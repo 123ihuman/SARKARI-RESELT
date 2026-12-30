@@ -1,0 +1,1840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+    <title>Sarkari Resalt – All India Jobs, Results, Admit Cards</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: #f4f4f4; color: #333; }
+        .top-header { background: #FB0303; color: white; text-align: center; padding: 15px; }
+        .top-header h1 { font-size: 38px; font-weight: 800; letter-spacing: -1px; }
+        .top-header p { font-size: 18px; font-weight: bold; }
+        .nav-bar { background: #1a237e; display: flex; justify-content: space-between; align-items: center; color: white; padding: 0 15px; }
+        .sort-container { max-width: 1100px; margin: 10px auto; padding: 0 15px; display: flex; align-items: center; font-size: 14px; }
+        #jobSort { padding: 6px 12px; border: 2px solid #1976d2; border-radius: 5px; font-size: 14px; font-weight: bold; color: #1976d2; background: white; cursor: pointer; outline: none; }
+        #jobSort:focus { border-color: #0d47a1; }
+        .nav-menu { display: flex; align-items: center; font-weight: bold; font-size: 15px; cursor: pointer; }
+        .nav-links { display: flex; }
+        .nav-links a { text-decoration: none; color: white; font-weight: bold; font-size: 13px; padding: 10px 10px; cursor: pointer; transition: background 0.2s; }
+        .nav-links a:hover { background: rgba(255, 255, 255, 0.15); }
+        .nav-icon { cursor: pointer; color: white; font-size: 18px; }
+        @media (max-width:600px) { .nav-links { display: none; } }
+        .banner { background: #fff; padding: 15px; text-align: center; font-size: 15px; border-bottom: 1px solid #ddd; }
+        .banner b { color: #FB0303; }
+        .banner-btn { background: #0d47a1; color: white; padding: 5px 10px; border-radius: 5px; font-size: 14px; font-weight: bold; text-decoration: none; display: inline-block; }
+        .home-container { max-width: 1100px; margin: 0 auto; padding: 15px; background: #fff; }
+        .tools-title { text-align: center; font-size: 20px; font-weight: bold; color: #0d47a1; margin: 20px 0; text-decoration: underline; cursor: pointer; }
+        .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+        @media (max-width:600px) { .tools-grid { grid-template-columns: repeat(2, 1fr); } }
+        .tool-box { color: white; text-align: center; padding: 15px; font-size: 14px; font-weight: bold; border-radius: 4px; cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; }
+        .tool-box:hover { transform: scale(1.02); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
+        .t-red { background: #FB0303; } .t-orange { background: #f57c00; } .t-pink { background: #ED13E3; }
+        .t-blue { background: #1976d2; } .t-green { background: #868A08; } .t-maroon { background: #5F0000; }
+        .discover-box { border: 1px solid #ddd; margin-bottom: 20px; background: #fff; }
+        .discover-header { padding: 15px; border-bottom: 1px solid #ddd; font-size: 16px; font-weight: bold; }
+        .discover-row { padding: 15px; border-bottom: 1px solid #ddd; cursor: pointer; font-size: 15px; display: flex; justify-content: space-between; transition: background 0.15s; }
+        .discover-row:hover { background: #f9f9f9; }
+        .arrow { color: #1976d2; font-weight: bold; }
+        .grid-3 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+        @media (min-width:900px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+        .box { border: 2px solid #A80909;; background: #fff; display: flex; flex-direction: column; }
+        .box-header { background: #A80909; color: white; text-align: center; padding: 10px; font-weight: bold; font-size: 16px; }
+        .box-content { padding: 10px; flex: 1; }
+        .box-content ul { list-style: square inside; padding-left: 5px; margin-top: 5px; }
+        .box-content li { margin-bottom: 5px; font-size: 13px; }
+        .box-content li a { text-decoration: none; color: #0000EF; font-size: 13px; cursor: pointer; transition: color 0.15s; }
+        .box-content li a:hover { text-decoration: underline; color: #0033cc; }
+        .view-more { background: #1976d2; color: white; text-decoration: none; text-align: center; display: block; padding: 8px; width: 90px; margin: 10px auto; border-radius: 20px; font-size: 13px; font-weight: bold; cursor: pointer; border: none; transition: background 0.15s; }
+        .view-more:hover { background: #0d47a1; }
+        .owner-section { background: linear-gradient(135deg, #1a237e, #311b92); color: white; text-align: center; padding: 40px 20px; border-top: 4px solid #FB0303; }
+        .owner-img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid #fff; object-fit: cover; margin-bottom: 15px; background: #555; }
+        .owner-name { font-size: 36px; font-weight: 900; color: #ffc107; text-shadow: 2px 2px 0 #FB0303; }
+        .owner-title { font-size: 18px; margin-bottom: 10px; font-weight: bold; }
+        .owner-details { font-size: 15px; line-height: 1.8; }
+        .owner-details b { color: #4caf50; }
+        .owner-contact { font-size: 18px; font-weight: bold; margin-top: 15px; color: #ffc107; }
+        .detail-page { display: none; max-width: 900px; margin: 0 auto; background: #fff; padding: 20px; animation: fadeIn 0.35s; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .back-btn { background: #e0e0e0; border: none; padding: 10px 18px; cursor: pointer; font-size: 14px; margin-bottom: 20px; border-radius: 5px; font-weight: bold; transition: background 0.15s; }
+        .back-btn:hover { background: #ccc; }
+        .dt-title { font-size: 26px; font-weight: 700; color: #FB0303; margin-bottom: 10px; line-height: 1.3; }
+        .dt-meta { font-size: 14px; color: #666; margin-bottom: 18px; border-bottom: 2px solid #eee; padding-bottom: 12px; }
+        .dt-meta a { color: #1976d2; text-decoration: none; }
+        .dt-intro { font-size: 15px; line-height: 1.7; margin-bottom: 20px; background: #f9f9f9; padding: 14px 18px; border-left: 4px solid #FB0303; border-radius: 3px; }
+        .dt-card { border: 1px solid #e0e0e0; border-radius: 5px; overflow: hidden; background: #fff; margin-bottom: 15px; }
+        .dt-card-header { padding: 10px 14px; font-weight: 700; font-size: 15px; color: #fff; background: #800000; }
+        .dt-card-header.green { background: #008000; } .dt-card-header.orange { background: #e67e22; }
+        .dt-card-header.blue { background: #000080; } .dt-card-header.pink { background: #c71586; }
+        .dt-card-header.teal { background: #00695c; }
+        .dt-card-body { padding: 12px 16px; font-size: 14px; line-height: 1.7; }
+        .dt-card-body ul { list-style: square inside; padding-left: 4px; }
+        .dt-card-body .total-number { font-size: 28px; font-weight: 900; color: #FB0303; text-align: center; padding: 10px 0; }
+        .dt-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        .dt-table th, .dt-table td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+        .dt-table th { background: #f0f0f0; font-weight: 700; }
+        .dt-links-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; padding: 14px 16px; }
+        @media (max-width:600px) { .dt-links-grid { grid-template-columns: 1fr 1fr; } }
+        .dt-link-btn { display: block; background: #e8f0fe; color: #1a237e; text-decoration: none; text-align: center; padding: 10px 6px; border-radius: 5px; font-size: 13px; font-weight: 600; border: 1px solid #c5d5ea; transition: background 0.15s, transform 0.1s; }
+        .dt-link-btn:hover { background: #d0e0f5; transform: scale(1.02); }
+        .dt-link-btn.apply { background: #1a237e; color: #fff; border-color: #1a237e; }
+        .dt-link-btn.apply:hover { background: #0d1555; }
+        .dt-link-btn.register { background: #008000; color: #fff; border-color: #008000; }
+        .dt-link-btn.register:hover { background: #006000; }
+        .dt-link-btn.login { background: #e67e22; color: #fff; border-color: #e67e22; }
+        .dt-link-btn.login:hover { background: #c96b1a; }
+        .dt-link-btn.syllabus { background: #800000; color: #fff; border-color: #800000; }
+        .dt-link-btn.syllabus:hover { background: #600000; }
+        .dt-link-btn.pattern { background: #00695c; color: #fff; border-color: #00695c; }
+        .dt-link-btn.pattern:hover { background: #004d40; }
+        .dt-link-btn.cutoff { background: #c71586; color: #fff; border-color: #c71586; }
+        .dt-link-btn.cutoff:hover { background: #a0106e; }
+        .dt-link-btn.official { background: #0d47a1; color: #fff; border-color: #0d47a1; }
+        .dt-link-btn.official:hover { background: #083178; }
+        .dt-link-btn.admit-download { background: #e65100; color: #fff; border-color: #e65100; }
+        .dt-link-btn.admit-download:hover { background: #bf360c; }
+        .dt-link-btn.result-download { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+        .dt-link-btn.result-download:hover { background: #1b5e20; }
+        .dt-faq { padding: 12px 16px; }
+        .dt-faq-item { margin-bottom: 12px; }
+        .dt-faq-item .q { font-weight: 700; color: #1a237e; }
+        .dt-faq-item .a { margin-top: 3px; color: #333; }
+        .dt-note { background: #fff3cd; border: 1px solid #ffc107; border-radius: 5px; padding: 12px 16px; margin: 15px 0 10px 0; font-size: 14px; color: #856404; }
+        #viewMorePage .dt-title { font-size: 28px; margin-bottom: 10px; }
+        #viewMorePage .dt-intro { margin-bottom: 20px; }
+        
+        /* SEARCH BAR WITH BUTTONS */
+        .search-container {
+            max-width: 1100px;
+            margin: 15px auto;
+            padding: 0 15px;
+            position: relative;
+        }
+        .search-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        #jobSearch {
+            width: 100%;
+            padding: 14px 80px 14px 20px;
+            font-size: 16px;
+            border: 2px solid #1976d2;
+            border-radius: 30px;
+            outline: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: box-shadow 0.2s;
+        }
+        #jobSearch:focus {
+            box-shadow: 0 4px 15px rgba(25, 118, 210, 0.3);
+            border-color: #0d47a1;
+        }
+        .search-btn {
+            position: absolute;
+            right: 10px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+            padding: 8px;
+            border-radius: 50%;
+            transition: background 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .search-btn:hover { background: rgba(25, 118, 210, 0.1); }
+        #voiceBtn { right: 45px; }
+        #clearBtn { right: 10px; display: none; }
+        #voiceBtn.listening { background: #FB0303; color: white; animation: pulse 1s infinite; }
+        @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        
+        /* COUNTDOWN TIMER */
+                .countdown-wrap { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:15px; }
+        .countdown-card {
+            flex:1; min-width:140px; color:white; padding:14px; border-radius:8px; text-align:center;
+            box-shadow:0 4px 12px rgba(0,0,0,0.15);
+        }
+        .countdown-card.apply  { background:linear-gradient(135deg,#ff6b35,#f7931e); }
+        .countdown-card.exam   { background:linear-gradient(135deg,#1976d2,#0d47a1); }
+        .countdown-card.result { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+        .countdown-card .label { font-size:12px; font-weight:bold; text-transform:uppercase; letter-spacing:1px; opacity:.9; }
+        .countdown-card .date  { font-size:13px; margin-top:4px; font-weight:bold; }
+        .countdown-card .timer { display:flex; justify-content:center; gap:6px; margin-top:8px; }
+        .countdown-card .time-unit { background:rgba(255,255,255,.2); padding:6px 8px; border-radius:5px; min-width:46px; }
+        .countdown-card .time-unit .num { font-size:20px; font-weight:900; display:block; }
+        .countdown-card .time-unit .unit { font-size:10px; text-transform:uppercase; }
+        /* STUDENT TOOLS HELPER BOX */
+        .tools-helper-box {
+            border: 2px solid #A80909;
+            background: #fff;
+            margin: 20px 0 10px 0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .tools-helper-header {
+            background: #A80909;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .tools-helper-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            padding: 15px;
+        }
+        @media (max-width: 900px) {
+            .tools-helper-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .tools-helper-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        .th-btn {
+            display: block;
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 12px 8px;
+            text-align: center;
+            text-decoration: none;
+            color: #1a237e;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.15s;
+        }
+        .th-btn:hover {
+            background: #e8f0fe;
+            border-color: #1976d2;
+            transform: translateY(-2px);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .th-btn small {
+            display: block;
+            color: #666;
+            font-weight: normal;
+            font-size: 11px;
+            margin-top: 3px;
+        }
+        .tools-helper-note {
+            background: #fff3cd;
+            border-top: 1px solid #ffc107;
+            padding: 10px 15px;
+            font-size: 13px;
+            color: #856404;
+            text-align: center;
+        }
+        .tools-helper-note b {
+            color: #A80909;
+        }
+    </style>
+</head>
+<body>
+
+<div id="homePage">
+    <div class="top-header">
+        <h1>SARKARI RESALT™</h1>
+        <p>SarkariResalt.com – All India Jobs, Results, Admit Cards</p>
+    </div>
+    <div class="nav-bar">
+        <div class="nav-menu" onclick="showHome()"><span style="margin-right:6px;">☰</span> Menu</div>
+        <div class="nav-links">
+            <a onclick="showHome()">Home</a>
+            <a onclick="showDetail('Latest Jobs')">Latest Job</a>
+            <a onclick="showDetail('Resalts')">Resalt</a>
+            <a onclick="showDetail('Admit Cards')">Admit Card</a>
+        </div>
+    </div>
+    <div class="banner">
+        Sarkari Resalt ™ Official website – Get Online Form, Results, Admit Card, Answer Key, Syllabus, Career News.
+        <b>Sarkari Yojana, Scholarship, Sarkari Notice</b> etc.
+        <span style="background:#ff0000;color:white;padding:2px 8px;border-radius:10px;font-size:12px;font-weight:bold;border:2px solid #000;">LIVE</span>
+        <a href="#" class="banner-btn">Preparing For Tests</a>
+    </div>
+
+    <div class="home-container">
+        <!-- SORT DROPDOWN -->
+        <div class="sort-container">
+            <label for="jobSort" style="font-weight:bold; color:#1976d2; margin-right:8px;">Sort:</label>
+            <select id="jobSort" onchange="sortJobs()">
+                <option value="default">Default (Category)</option>
+                <option value="az">A → Z (Alphabetical)</option>
+                <option value="za">Z → A (Reverse)</option>
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+            </select>
+        </div>
+        <!-- SEARCH BAR WITH VOICE + CLEAR -->
+        <div class="search-container">
+            <div class="search-wrapper">
+                <input type="text" id="jobSearch" placeholder="🔍 Search for a job, exam, result, or admit card..." onkeyup="filterJobs()">
+                <button class="search-btn" id="voiceBtn" onclick="startVoiceSearch()" title="Voice Search">🎤</button>
+                <button class="search-btn" id="clearBtn" onclick="clearSearch()" title="Clear">✕</button>
+            </div>
+        </div>
+
+        <div class="tools-title"></div>
+        <div class="tools-grid">
+            <div class="tool-box t-red" onclick="showDetail('CM Kamal Yojana Online Form 2026')">CM Kamal Yojana Online Form 2026</div>
+            <div class="tool-box t-orange" onclick="showDetail('India Post GDS 2026')">Railway RRB Group D Form (35,600 Posts)</div>
+            <div class="tool-box t-pink" onclick="showDetail('UP Polytechnic JEECUP Admission Form 2027')">UP Polytechnic JEECUP Admission Form 2027</div>
+            <div class="tool-box t-blue" onclick="showDetail('UP Police Constable Form (2954 Posts)')">UP Police Constable Form (2954 Posts)</div>
+            <div class="tool-box t-green" onclick="showDetail('MECL Non Executive 2026')">UP Police SI Online Form (1668 Posts)</div>
+            <div class="tool-box t-maroon" onclick="showDetail('UPSSSC Computer Operator 2026')">UPTET February Online Form 2027</div>
+        </div>
+
+        <div class="grid-3">
+            <!-- BOX 1: RESULTS -->
+            <div class="box">
+                <div class="box-header">📊 Results</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('UPSSSC PET Result 2026 – Out')">UPSSSC PET Result 2026 – Out</a></li>
+                        <li><a onclick="showDetail('RRB ALP CEN 01/2026 Result / Score Card 2026 – Out')">RRB ALP CEN 01/2026 Result / Score Card 2026 – Out</a></li>
+                        <li><a onclick="showDetail('Railway RRB Technician Grade-III Result / Score Card 2026 – Out')">Railway RRB Technician Grade-III Result / Score Card 2026 – Out</a></li>
+                        <li><a onclick="showDetail('ISRO ISTRAC Various Post Result 2026')">ISRO ISTRAC Various Post Result 2026</a></li>
+                        <li><a onclick="showDetail('UPSC CDS-I OTA Final Result 2026')">UPSC CDS-I OTA Final Result 2026</a></li>
+                        <li><a onclick="showDetail('SBI Probationary Officers PO Final Result 2026 – Out')">SBI Probationary Officers PO Final Result 2026 – Out</a></li>
+                        <li><a onclick="showDetail('DRDO CEPTAM-11 Tech-A Final Result 2026')">DRDO CEPTAM-11 Tech-A Final Result 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Junior Assistant Typing Test Result 2026')">UPSSSC Junior Assistant Typing Test Result 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Junior Analyst Food 2024 Final Result With Marks')">UPSSSC Junior Analyst Food 2024 Final Result With Marks</a></li>
+                        <li><a onclick="showDetail('UPCISB UP Cooperative Bank Various Post Final Result 2026')">UPCISB UP Cooperative Bank Various Post Final Result 2026</a></li>
+                        <li><a onclick="showDetail('CISF ASI Paramedical Staff Answer Key 2026 – Out')">CISF ASI Paramedical Staff Answer Key 2026 – Out</a></li>
+                        <li><a onclick="showDetail('BSF CAPF HC (Ministerial) CBT Result 2026 – Out')">BSF CAPF HC (Ministerial) CBT Result 2026 – Out</a></li>
+                        <li><a onclick="showDetail('RRVUNL Junior Engineer JE Result 2026')">RRVUNL Junior Engineer JE Result 2026</a></li>
+                        <li><a onclick="showDetail('NTA UGC NET JRF December Answer Key 2026')">NTA UGC NET JRF December Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('ONGC Apprentice Result 2026')">ONGC Apprentice Result 2026</a></li>
+                        <li><a onclick="showDetail('MPESB MP Police HC Computer and ASI Computer Practical Final Result 2026')">MPESB MP Police HC Computer and ASI Computer Practical Final Result 2026</a></li>
+                        <li><a onclick="showDetail('RRB NTPC Graduate Level Final Result 2026')">RRB NTPC Graduate Level Final Result 2026</a></li>
+                        <li><a onclick="showDetail('UIICL Administrative Officers AO Mains Result 2026')">UIICL Administrative Officers AO Mains Result 2026</a></li>
+                        <li><a onclick="showDetail('UPESSC UP TGT Answer Key 2026')">UPESSC UP TGT Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('SSC GD Constable PET / PST Result 2026')">SSC GD Constable PET / PST Result 2026</a></li>
+                        <li><a onclick="showDetail('NCL HEMM Result 2026')">NCL HEMM Result 2026</a></li>
+                        <li><a onclick="showDetail('Delhi High Court SPA Typing Test Result 2026')">Delhi High Court SPA Typing Test Result 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Regional Youth Welfare Officer Eligibility Result 2026')">UPSSSC Regional Youth Welfare Officer Eligibility Result 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Sports Directorate Eligibility Result 2026')">UPSSSC Sports Directorate Eligibility Result 2026</a></li>
+                        <li><a onclick="showDetail('SSC JHT 2025 Paper-II Marks – Out')">SSC JHT 2025 Paper-II Marks – Out</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Resalts')">View More</a>
+                </div>
+            </div>
+            
+            <!-- BOX 3: ADMIT CARDS -->
+            <div class="box">
+                <div class="box-header">🎫 Admit Cards</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('UPSSSC PET Result 2026 – Out')">UPSSSC PET Result 2026 – Out</a></li>
+                        <li><a onclick="showDetail('NTA JEE Mains Session I Exam City Details 2027 – Out')">NTA JEE Mains Session I Exam City Details 2027 – Out</a></li>
+                        <li><a onclick="showDetail('RRB NTPC 10+2 UG Admit Card 2026')">RRB NTPC 10+2 UG Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('Haryana Special TET Exam Date 2027')">Haryana Special TET Exam Date 2027</a></li>
+                        <li><a onclick="showDetail('HSSC Police Constable PST Admit Card 2026')">HSSC Police Constable PST Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('BPSC School Teacher TRE 4.0 Exam Date 2027')">BPSC School Teacher TRE 4.0 Exam Date 2027</a></li>
+                        <li><a onclick="showDetail('SSC Combined Hindi Translators JHT Paper-II Exam Date 2027')">SSC Combined Hindi Translators JHT Paper-II Exam Date 2027</a></li>
+                        <li><a onclick="showDetail('Railway RRB Isolated Categories Application Status 2026 – Out')">Railway RRB Isolated Categories Application Status 2026 – Out</a></li>
+                        <li><a onclick="showDetail('UPESSC UP Principal Inter Level Exam City Details 2026')">UPESSC UP Principal Inter Level Exam City Details 2026</a></li>
+                        <li><a onclick="showDetail('UPESSC UP Headmaster Exam City Details 2026')">UPESSC UP Headmaster Exam City Details 2026</a></li>
+                        <li><a onclick="showDetail('SSC CHSL 10+2 Tier-I Admit Card 2026')">SSC CHSL 10+2 Tier-I Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('ISRO URSC Various Post Admit Card 2026')">ISRO URSC Various Post Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('UPSC Principal, Vice Principal Admit Card 2026')">UPSC Principal, Vice Principal Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026')">Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Inter (12th) Level Exam Date 2026')">UPSSSC Inter (12th) Level Exam Date 2026</a></li>
+                        <li><a onclick="showDetail('IBPS Clerk (CSA) 16th Mains Admit Card 2026')">IBPS Clerk (CSA) 16th Mains Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('RRB Section Controller CBAT Exam Date 2026 – Out')">RRB Section Controller CBAT Exam Date 2026 – Out</a></li>
+                        <li><a onclick="showDetail('Bihar BPSC 72 Pre New Exam Date 2026')">Bihar BPSC 72 Pre New Exam Date 2026</a></li>
+                        <li><a onclick="showDetail('ISRO SDSC SHAR Various Post Exam Date 2026')">ISRO SDSC SHAR Various Post Exam Date 2026</a></li>
+                        <li><a onclick="showDetail('NTA NIFTEE 2027 Exam City Details')">NTA NIFTEE 2027 Exam City Details</a></li>
+                        <li><a onclick="showDetail('NBEMS Group A, B & C Various Post Skill Test Date 2026')">NBEMS Group A, B & C Various Post Skill Test Date 2026</a></li>
+                        <li><a onclick="showDetail('RRB NTPC Graduate Level Admit Card 2026')">RRB NTPC Graduate Level Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('SIDBI Assistant Manager Admit Card 2026')">SIDBI Assistant Manager Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('Bihar Board Class 10th / 12th Model Question Paper 2027')">Bihar Board Class 10th / 12th Model Question Paper 2027</a></li>
+                        <li><a onclick="showDetail('UKPSC Lower PCS Pre Admit Card 2026')">UKPSC Lower PCS Pre Admit Card 2026</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Admit Cards')">View More</a>
+                </div>
+            </div>
+<!-- BOX 2: LATEST JOBS -->
+            <div class="box">
+                <div class="box-header">🏢 Latest Jobs – Active Now</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('CM Kamal Yojana UP 2026')">CM Kamal Yojana UP 2026</a></li>
+                        <li><a onclick="showDetail('Railway RRB Group D Online Form 2027 (35,600 Posts)')">Railway RRB Group D Online Form 2027 (35,600 Posts)</a></li>
+                        <li><a onclick="showDetail('UPSRTC Bus Conductor Online Form 2027 (4087 Posts)')">UPSRTC Bus Conductor Online Form 2027 (4087 Posts)</a></li>
+                        <li><a onclick="showDetail('UP Police Constable Online Form 2026 (2954 Posts)')">UP Police Constable Online Form 2026 (2954 Posts)</a></li>
+                        <li><a onclick="showDetail('CGPSC State Service Exam SSE Online Form 2027')">CGPSC State Service Exam SSE Online Form 2027</a></li>
+                        <li><a onclick="showDetail('UPTET Exam 2027 Online Form – Last Date Today')">UPTET Exam 2027 Online Form – Last Date Today</a></li>
+                        <li><a onclick="showDetail('UKSSSC Constable Various Post Online Form 2026 – Last Date Today')">UKSSSC Constable Various Post Online Form 2026 – Last Date Today</a></li>
+                        <li><a onclick="showDetail('Railway RRC SER Apprentice Online Form 2027 (3565 Posts)')">Railway RRC SER Apprentice Online Form 2027 (3565 Posts)</a></li>
+                        <li><a onclick="showDetail('Assam Rifles Technical / Tradesman Online Form 2026 – Re-Open')">Assam Rifles Technical / Tradesman Online Form 2026 – Re-Open</a></li>
+                        <li><a onclick="showDetail('Railway RRC WR Apprentice Online Form 2027 (6473 Posts)')">Railway RRC WR Apprentice Online Form 2027 (6473 Posts)</a></li>
+                        <li><a onclick="showDetail('UP Police SI Online Form 2026 (1668 Posts)')">UP Police SI Online Form 2026 (1668 Posts)</a></li>
+                        <li><a onclick="showDetail('BPSC AEDO Online Form 2026')">BPSC AEDO Online Form 2026</a></li>
+                        <li><a onclick="showDetail('SBI SCO Rajbhasha Adhikari Online Form 2026 – Last Date Today')">SBI SCO Rajbhasha Adhikari Online Form 2026 – Last Date Today</a></li>
+                        <li><a onclick="showDetail('MPPSC Pre 2027 Online Form')">MPPSC Pre 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('OICL Administrative Officer Online Form 2027')">OICL Administrative Officer Online Form 2027</a></li>
+                        <li><a onclick="showDetail('LIC HFL Junior Assistant Online Form 2027')">LIC HFL Junior Assistant Online Form 2027</a></li>
+                        <li><a onclick="showDetail('Bihar BSEB DElEd 2027 Online Form')">Bihar BSEB DElEd 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('United Insurance UIIC Assistant Online Form 2026')">United Insurance UIIC Assistant Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Police SI Confidential ASI Clerk, Accounts Online Form 2026')">UP Police SI Confidential ASI Clerk, Accounts Online Form 2026</a></li>
+                        <li><a onclick="showDetail('CRPF Paramedical Staff Online Form 2027')">CRPF Paramedical Staff Online Form 2027</a></li>
+                        <li><a onclick="showDetail('Allahabad High Court UPHJS Online Form 2027')">Allahabad High Court UPHJS Online Form 2027</a></li>
+                        <li><a onclick="showDetail('Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form')">Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('Indian Army SSC Technical 69th Women October 2027 Online Form')">Indian Army SSC Technical 69th Women October 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('Indian Army SSC Technical 69th Men October 2027 Online Form')">Indian Army SSC Technical 69th Men October 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('Indian Navy SSC Officer January 2028 Batch Online Form')">Indian Navy SSC Officer January 2028 Batch Online Form</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Latest Jobs')">View More</a>
+                </div>
+            </div>
+            <!-- BOX 4: ANSWER KEY -->
+            <div class="box">
+                <div class="box-header">🔑 Answer Key</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('CISF ASI Paramedical Staff Answer Key 2026 – Out')">CISF ASI Paramedical Staff Answer Key 2026 – Out</a></li>
+                        <li><a onclick="showDetail('NTA UGC NET JRF December Answer Key 2026')">NTA UGC NET JRF December Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('Haryana HTET Answer Key 2026 – Out')">Haryana HTET Answer Key 2026 – Out</a></li>
+                        <li><a onclick="showDetail('Supreme Court Junior Court Attendant Answer Key 2026 – Out')">Supreme Court Junior Court Attendant Answer Key 2026 – Out</a></li>
+                        <li><a onclick="showDetail('MPESB Primary and Secondary Teachers MSPSTET Answer Key 2026')">MPESB Primary and Secondary Teachers MSPSTET Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('UPESSC UP TGT Answer Key 2026')">UPESSC UP TGT Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out')">Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out</a></li>
+                        <li><a onclick="showDetail('Supreme Court SCI Court Assistant Answer Key 2026 – Out')">Supreme Court SCI Court Assistant Answer Key 2026 – Out</a></li>
+                        <li><a onclick="showDetail('UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026')">UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Auditor / Assistant Accountant Answer Key 2026')">UPSSSC Auditor / Assistant Accountant Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Veterinary Pharmacist Answer Key 2026')">UPSSSC Veterinary Pharmacist Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Livestock Extension Officer Answer Key 2026')">UPSSSC Livestock Extension Officer Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('UPSSSC Computer Operator Answer Key 2026')">UPSSSC Computer Operator Answer Key 2026</a></li>
+                        <li><a onclick="showDetail('UP PGT Teacher Answer Key 2026 – Out')">UP PGT Teacher Answer Key 2026 – Out</a></li>
+                        <li><a onclick="showDetail('RSSB CET 12th Level Answer Key 2026')">RSSB CET 12th Level Answer Key 2026</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Answer Key')">View More</a>
+                </div>
+            </div>
+<!-- BOX 6: DOCUMENTS & SERVICES -->
+            <div class="box">
+                <div class="box-header">Documents</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('NIELIT CCC Online Form, Admit Card, Result 2026')">NIELIT CCC Online Form, Admit Card, Result 2026</a></li>
+                        <li><a onclick="showDetail('UP Scholarship Online Form 2026-27')">UP Scholarship Online Form 2026-27</a></li>
+                        <li><a onclick="showDetail('Rajasthan Uttar Matric Scholarship 2026')">Rajasthan Uttar Matric Scholarship 2026</a></li>
+                        <li><a onclick="showDetail('Aadhar Card Download, Correction, Status 2026')">Aadhar Card Download, Correction, Status 2026</a></li>
+                        <li><a onclick="showDetail('PAN Card Registration, Correction & Other Service 2026')">PAN Card Registration, Correction & Other Service 2026</a></li>
+                        <li><a onclick="showDetail('UP Income, Cast, Residential Certificate Online Verification 2026')">UP Income, Cast, Residential Certificate Online Verification 2026</a></li>
+                        <li><a onclick="showDetail('Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026')">Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026</a></li>
+                        <li><a onclick="showDetail('Voter ID Registration & Other Voter Service 2026')">Voter ID Registration & Other Voter Service 2026</a></li>
+                        <li><a onclick="showDetail('Bihar Dakhil Kharij, Registration Online 2026')">Bihar Dakhil Kharij, Registration Online 2026</a></li>
+                        <li><a onclick="showDetail('UP Dakhil Kharij, Registration Online 2026')">UP Dakhil Kharij, Registration Online 2026</a></li>
+                        <li><a onclick="showDetail('Delhi Laxmi Yojana Form 2026')">Delhi Laxmi Yojana Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Police OTR Registration 2025')">UP Police OTR Registration 2025</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Documents')">View More</a>
+                </div>
+            </div>
+            <!-- BOX 5: ADMISSION -->
+            <div class="box">
+                <div class="box-header">🎓 Admission</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('CM Kamal Yojana UP 2026')">CM Kamal Yojana UP 2026</a></li>
+                        <li><a onclick="showDetail('Bihar BSEB DElEd 2027 Online Form')">Bihar BSEB DElEd 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('NTA CMAT 2027 Online Form')">NTA CMAT 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('KVS Class 1 Online Form 2027')">KVS Class 1 Online Form 2027</a></li>
+                        <li><a onclick="showDetail('NTA CUET PG Online Form 2027')">NTA CUET PG Online Form 2027</a></li>
+                        <li><a onclick="showDetail('UP RTE Online Form 2027')">UP RTE Online Form 2027</a></li>
+                        <li><a onclick="showDetail('UP Polytechnic JEECUP 2027 Online Form')">UP Polytechnic JEECUP 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('UP Free TABLET / Laptop E KYC Portal 2026')">UP Free TABLET / Laptop E KYC Portal 2026</a></li>
+                        <li><a onclick="showDetail('NTA AISSEE 2027 Online Form')">NTA AISSEE 2027 Online Form</a></li>
+                        <li><a onclick="showDetail('Bihar BSEB DELED Spot Admission 2025-27')">Bihar BSEB DELED Spot Admission 2025-27</a></li>
+                        <li><a onclick="showDetail('BCECE Mop-Up Revised Counselling Schedule 2025')">BCECE Mop-Up Revised Counselling Schedule 2025</a></li>
+                        <li><a onclick="showDetail('Bihar ITI CAT Offline Mop-Up Counselling 2025')">Bihar ITI CAT Offline Mop-Up Counselling 2025</a></li>
+                        <li><a onclick="showDetail('UP Polytechnic JEECUP Online Counseling 2025')">UP Polytechnic JEECUP Online Counseling 2025</a></li>
+                        <li><a onclick="showDetail('MUIT Diploma Admissions Online Form 2025')">MUIT Diploma Admissions Online Form 2025</a></li>
+                        <li><a onclick="showDetail('MUIT Noida MAJMC, BAJMC, Bachelor of Animation Online Form 2025')">MUIT Noida MAJMC, BAJMC, Bachelor of Animation Online Form 2025</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Admission')">View More</a>
+                </div>
+            </div>
+            <!-- BOX 7: 10th/ITI JOBS -->
+            <div class="box">
+                <div class="box-header">🔧 10th/ITI Jobs</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('UPSSSC Junior Engineer JE (Electrical) Online Form 2026')">UPSSSC Junior Engineer JE (Electrical) Online Form 2026</a></li>
+                        <li><a onclick="showDetail('MPESB MP Police Constable Driver Online Form 2026')">MPESB MP Police Constable Driver Online Form 2026</a></li>
+                        <li><a onclick="showDetail('MPESB Group 3 Sub Engineer & Other Post Online Form 2026')">MPESB Group 3 Sub Engineer & Other Post Online Form 2026</a></li>
+                        <li><a onclick="showDetail('ITBP HC (Motor Mechanic) Online Form 2026')">ITBP HC (Motor Mechanic) Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UKSSSC Group C Various Post Online Form 2026')">UKSSSC Group C Various Post Online Form 2026</a></li>
+                        <li><a onclick="showDetail('JSSC 10+2 Inter Level JILCCE Online form 2026')">JSSC 10+2 Inter Level JILCCE Online form 2026</a></li>
+                        <li><a onclick="showDetail('RRC SR Apprentice Online Form 2026 (4471 Posts)')">RRC SR Apprentice Online Form 2026 (4471 Posts)</a></li>
+                        <li><a onclick="showDetail('RRC ECOR Apprentice Online Form 2026')">RRC ECOR Apprentice Online Form 2026</a></li>
+                        <li><a onclick="showDetail('PGCIL Apprentice Online Form 2026')">PGCIL Apprentice Online Form 2026</a></li>
+                        <li><a onclick="showDetail('RCF Kapurthala Apprentice Online Form 2026')">RCF Kapurthala Apprentice Online Form 2026</a></li>
+                        <li><a onclick="showDetail('Odisha Anganwadi Bharti Online Form 2026')">Odisha Anganwadi Bharti Online Form 2026</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('10th/ITI Jobs')">View More</a>
+                </div>
+            </div>
+            <!-- BOX 8: PRIVATE / OUTSOURCING JOBS -->
+            <div class="box">
+                <div class="box-header">🧑‍💼 Private & Outsourcing Jobs</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('UPSRTC Ghaziabad Bus Conductor Online Form 2027')">UPSRTC Ghaziabad Bus Conductor Online Form 2027</a></li>
+                        <li><a onclick="showDetail('UPSRTC Meerut Bus Conductor Online Form 2027')">UPSRTC Meerut Bus Conductor Online Form 2027</a></li>
+                        <li><a onclick="showDetail('UP Ballia ECCE Educator Online Form 2026')">UP Ballia ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Balrampur ECCE Educator Online Form 2026')">UP Balrampur ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Saharanpur ECCE Educator Online Form 2026')">UP Saharanpur ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Mahoba ECCE Educator Online Form 2026')">UP Mahoba ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Varanasi ECCE Educator Online Form 2026')">UP Varanasi ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Unnao ECCE Educator Online Form 2026')">UP Unnao ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Sant Ravidas Nagar ECCE Educator Online Form 2026')">UP Sant Ravidas Nagar ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Ayodhya ECCE Educator Online Form 2026')">UP Ayodhya ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Varanasi ECCE Educator Online Form 2026')">UP Varanasi ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Prayagraj ECCE Educator Online Form 2026')">UP Prayagraj ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Sant Kabir Nagar ECCE Educator Online Form 2026')">UP Sant Kabir Nagar ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Bulandshahar ECCE Educator Online Form 2026')">UP Bulandshahar ECCE Educator Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UP Kanpur ECCE Educator Online Form 2026')">UP Kanpur ECCE Educator Online Form 2026</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Outsourcing Jobs')">View More</a>
+                </div>
+            </div>
+            <!-- BOX 9: SYLLABUS -->
+            <div class="box">
+                <div class="box-header">📖 Syllabus</div>
+                <div class="box-content">
+                    <ul>
+                        <li><a onclick="showDetail('CTET Exam Admit Card 2026')">CTET Exam Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('ASRB ICAR Technical Assistant Online Form 2026')">ASRB ICAR Technical Assistant Online Form 2026</a></li>
+                        <li><a onclick="showDetail('UPPSC Various Posts Online Form 2026')">UPPSC Various Posts Online Form 2026</a></li>
+                        <li><a onclick="showDetail('AAI Junior Executive & Manager Admit Card 2026')">AAI Junior Executive & Manager Admit Card 2026</a></li>
+                        <li><a onclick="showDetail('NIELIT CCC Online Form, Admit Card, Result 2026')">NIELIT CCC Online Form, Admit Card, Result 2026</a></li>
+                        <li><a onclick="showDetail('Bank Of Baroda LBO Admit Card 2026 – Out')">Bank Of Baroda LBO Admit Card 2026 – Out</a></li>
+                    </ul>
+                    <a class="view-more" onclick="showDetail('Syllabus')">View More</a>
+                </div>
+            </div>
+                </div><!-- end grid-3 -->
+
+        <!-- ===== STUDENT TOOLS BOX ===== -->
+        <div class="tools-helper-box">
+            <div class="tools-helper-header">🛠️ Student Form Helpers – Free Tools (Apply Forms Easily)</div>
+            <div class="tools-helper-grid">
+                <a href="https://www.ilovepdf.com/compress_pdf" target="_blank" class="th-btn">📦 Compress PDF<br><small>Reduce file size</small></a>
+                <a href="https://www.ilovepdf.com/merge" target="_blank" class="th-btn">📑 Merge PDF<br><small>Combine documents</small></a>
+                <a href="https://www.ilovepdf.com/jpg_to_pdf" target="_blank" class="th-btn">🖼️ JPG to PDF<br><small>Image to PDF</small></a>
+                <a href="https://www.ilovepdf.com/pdf_to_jpg" target="_blank" class="th-btn">📄 PDF to JPG<br><small>PDF to image</small></a>
+                <a href="https://www.ilovepdf.com/split_pdf" target="_blank" class="th-btn">✂️ Split PDF<br><small>Extract pages</small></a>
+                <a href="https://www.resizeimage.net/" target="_blank" class="th-btn">📐 Resize Image<br><small>Photo size fix</small></a>
+                <a href="https://tinypng.com/" target="_blank" class="th-btn">🗜️ Compress Image<br><small>TinyPNG</small></a>
+                <a href="https://webresizer.com/" target="_blank" class="th-btn">✏️ Crop & Resize<br><small>Photo editor</small></a>
+                <a href="https://www.convertio.co/jpg-png/" target="_blank" class="th-btn">🔄 JPG ↔ PNG<br><small>Format change</small></a>
+                <a href="https://img2pdf.com/" target="_blank" class="th-btn">📷 Images to PDF<br><small>Multiple images</small></a>
+                <a href="https://smallpdf.com/sign-pdf" target="_blank" class="th-btn">✍️ Sign PDF<br><small>Add signature</small></a>
+                <a href="https://www.ilovepdf.com/rotate_pdf" target="_blank" class="th-btn">🔄 Rotate PDF<br><small>Fix orientation</small></a>
+            </div>
+            <div class="tools-helper-note">
+                ⚠️ <b>Tip:</b> Most govt forms need photo (20-50 KB, 3.5×4.5 cm) & signature (10-20 KB, 3.5×1.5 cm). Use <b>Resize Image</b> + <b>Compress Image</b> tools above.
+            </div>
+        </div>
+        <!-- ===== END STUDENT TOOLS BOX ===== -->
+
+    </div><!-- end home-container -->
+
+    <div class="owner-section">
+        <img src="owner.jpg" alt="DIVY" class="owner-img" onerror="this.style.display='none'">
+        <div class="owner-name">DIVY</div>
+        <div class="owner-title">Website Developer & Owner</div>
+        <div class="owner-contact">📞 Mobile: 9369224174<br>📧 E-mail: umadivy500@gmail.com</div>
+    </div>
+</div>
+
+<!-- ===== DETAIL PAGE ===== -->
+<div id="detailPage" class="detail-page">
+    <button class="back-btn" onclick="showHome()">← Back to Home</button>
+    <div class="dt-title" id="dtTitle">Sarkari Resalt Post Details</div>
+    <div class="dt-meta" id="dtMeta">
+        <span id="dtDate">📅 Post Date: </span>
+        <span style="margin-left:20px;" id="dtOfficialLink">🔗 <a href="#" target="_blank" id="officialSiteLink">Visit Official Website</a></span>
+    </div>
+    <div class="dt-intro" id="dtIntro">Details about this post have been released on the official website.</div>
+    <div id="dtCountdown"></div>
+    <div id="dtContent"></div>
+
+    <div style="margin-top:10px; border:1px solid #ddd; border-radius:5px; background:#fff;">
+        <div style="background:#000080; color:#fff; padding:10px 14px; font-weight:700; font-size:16px; border-radius:5px 5px 0 0;">🔗 Useful Important Links</div>
+        <div class="dt-links-grid" id="dtLinksGrid">
+            <a href="#" target="_blank" class="dt-link-btn apply" id="linkApply">📝 Apply Online</a>
+            <a href="#" target="_blank" class="dt-link-btn register" id="linkRegister">📋 Registration</a>
+            <a href="#" target="_blank" class="dt-link-btn login" id="linkLogin">🔐 Login</a>
+            <a href="#" target="_blank" class="dt-link-btn official" id="linkOfficial">🏛️ Official Website</a>
+            <a href="#" target="_blank" class="dt-link-btn syllabus" id="linkSyllabus">📖 Syllabus PDF</a>
+            <a href="#" target="_blank" class="dt-link-btn pattern" id="linkPattern">📊 Exam Pattern</a>
+            <a href="#" target="_blank" class="dt-link-btn cutoff" id="linkCutoff">✂️ Cut Off</a>
+            <a href="#" target="_blank" class="dt-link-btn" id="linkNotification" style="background:#6a1b9a;color:#fff;border-color:#6a1b9a;">📄 Notification</a>
+            <a href="#" target="_blank" class="dt-link-btn admit-download" id="linkAdmit">🎫 Admit Card Download</a>
+            <a href="#" target="_blank" class="dt-link-btn result-download" id="linkResult">📊 Result Download</a>
+        </div>
+    </div>
+
+    <div class="dt-note">⚠️ <strong>Disclaimer:</strong> All information is based on official notifications or historical trends. Dates, vacancies, fees, and eligibility are estimates to help you prepare. For accurate details, verify on the official website.</div>
+
+    <div class="owner-section" style="margin-top:25px; border-radius:5px;">
+        <div class="owner-name" style="font-size:28px;">DIVY</div>
+        <div class="owner-title">Website Developer & Owner</div>
+        <div class="owner-contact">📞 Mobile: 9369224174<br>📧 E-mail: umadivy500@gmail.com</div>
+    </div>
+</div>
+
+<!-- ===== VIEW MORE PAGE ===== -->
+<div id="viewMorePage" class="detail-page">
+    <button class="back-btn" onclick="closeViewMore()">← Back to Home</button>
+    <div class="dt-title" id="vmTitle">All Entries</div>
+    <div class="dt-intro" id="vmIntro">More entries from various categories.</div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;" id="vmContent"></div>
+    <div style="text-align:center; margin-top:20px;">
+        <button onclick="closeViewMore()" style="background:#1976d2; color:white; border:none; padding:10px 25px; border-radius:5px; cursor:pointer; font-weight:bold;">← Back to Home</button>
+    </div>
+    <div class="dt-note">⚠️ Disclaimer: All data based on official notifications or historical trends.</div>
+</div>
+
+<script>
+    // ============================================================
+    //  DATA OBJECT
+    // ============================================================
+    const examData = {
+    "UPSSSC PET Result 2026 – Out": {
+        title: "UPSSSC PET Result 2026 – Out",
+        intro: "UPSSSC PET 2026 Result declared on 30 December 2026. Download scorecard from upsssc.gov.in",
+        publication_date: "30 December 2026", start_date: "03 August 2026",
+        last_date: "07 September 2026", exam_date: "25, 30 October & 01 November 2026",
+        admit_release_date: "17 October 2026", result_date: "30 December 2026",
+        tier_details: "Single Tier PET Exam", interview_date: "Not Applicable",
+        fee: ["General / OBC: ₹ 185/-", "SC / ST: ₹ 95/-", "PH: ₹ 25/-"],
+        age: ["18-40 Years (as on 01 July 2026)"], total: "Qualifying Exam", vacancy: [],
+        eligibility: "Class 10 Pass from recognized board",
+        selection: ["Online Examination"],
+        official: "https://upsssc.gov.in/", apply: "https://upsssc.gov.in/",
+        register: "https://upsssc.gov.in/", login: "https://upsssc.gov.in/",
+        syllabus: "https://upsssc.gov.in/", pattern: "https://upsssc.gov.in/",
+        cutoff: "https://upsssc.gov.in/", notification: "https://upsssc.gov.in/",
+        admit: "https://upsssc.gov.in/", result: "https://upsssc.gov.in/",
+        faq: [["Result date?", "30 Dec 2026"], ["Official site?", "upsssc.gov.in"]]
+    },
+    "RRB ALP CEN 01/2026 Result / Score Card 2026 – Out": {
+        title: "RRB ALP CEN 01/2026 Result / Score Card 2026 – Out",
+        intro: "RRB ALP CBT-1 Result & Score Card released on 29 December 2026. CBT-II: 02-03 February 2027 (Tentative).",
+        publication_date: "29 December 2026", start_date: "15 May 2026",
+        last_date: "14 June 2026", exam_date: "03 – 05 November 2026",
+        admit_release_date: "30 October 2026", result_date: "29 December 2026",
+        tier_details: "CBT-1, CBT-2 (02-03 Feb 2027), CBAT, DV & Medical", interview_date: "Not Applicable",
+        fee: ["General / OBC: ₹ 500/-", "SC / ST / PwBD / Ex-Serviceman: ₹ 250/-", "Refund after CBT-1: ₹ 400/- (Gen/OBC), ₹ 250/- (others)"],
+        age: ["18-30 Years (as on 01 July 2026)"], total: "14,627 Posts",
+        vacancy: [["UR", "4,860"], ["OBC", "2,598"], ["EWS", "1,004"], ["SC", "1,746"], ["ST", "919"]],
+        eligibility: "10th + ITI / Diploma / Engineering Degree",
+        selection: ["CBT 1", "CBT 2", "CBAT", "Document Verification & Medical"],
+        official: "https://indianrailways.gov.in/", apply: "https://www.rrbapply.gov.in/",
+        register: "https://www.rrbapply.gov.in/", login: "https://www.rrbapply.gov.in/",
+        syllabus: "https://indianrailways.gov.in/", pattern: "https://indianrailways.gov.in/",
+        cutoff: "https://www.rrbapply.gov.in/", notification: "https://www.rrbapply.gov.in/",
+        admit: "https://www.rrbapply.gov.in/", result: "https://www.rrbapply.gov.in/",
+        faq: [["Result date?", "29 Dec 2026"], ["Next stage?", "CBT-II: 02-03 Feb 2027"]]
+    },
+    "Railway RRB Technician Grade-III Result / Score Card 2026 – Out": {
+        title: "Railway RRB Technician Grade-III Result / Score Card 2026 – Out",
+        intro: "RRB Technician Grade-III Result released on 30 December 2026. Grade-I Result: 28 December 2026.",
+        publication_date: "30 December 2026", start_date: "30 June 2026",
+        last_date: "29 July 2026", exam_date: "06 – 09 October 2026",
+        admit_release_date: "02 October 2026", result_date: "30 December 2026",
+        tier_details: "CBT (Grade-I & Grade-III), Document Verification", interview_date: "Not Applicable",
+        fee: ["General / EWS / OBC: ₹ 500/-", "SC / ST / PH / Female: ₹ 250/-", "Correction: ₹ 250/-"],
+        age: ["18-30 Years (Tech Gr-III)", "18-33 Years (Tech Gr-I Signal)"], total: "6,557 Posts",
+        vacancy: [["Technician Grade III & Grade I", "6,557"]],
+        eligibility: "10th + ITI / 12th + PCM / Diploma / B.E./B.Tech/B.Sc Engg",
+        selection: ["CBT", "Document Verification", "Medical Test"],
+        official: "https://indianrailways.gov.in/", apply: "https://www.rrbapply.gov.in/",
+        register: "https://www.rrbapply.gov.in/", login: "https://www.rrbapply.gov.in/",
+        syllabus: "https://indianrailways.gov.in/", pattern: "https://indianrailways.gov.in/",
+        cutoff: "https://www.rrbapply.gov.in/", notification: "https://www.rrbapply.gov.in/",
+        admit: "https://www.rrbapply.gov.in/", result: "https://www.rrbapply.gov.in/",
+        faq: [["Gr-III Result?", "30 Dec 2026"], ["Gr-I Result?", "28 Dec 2026"]]
+    },
+    "ISRO ISTRAC Various Post Result 2026": {
+        title: "ISRO ISTRAC Various Post Result 2026",
+        intro: "ISRO ISTRAC Various Post CBT Result declared on 29 December 2026 for 26 posts.",
+        publication_date: "29 December 2026", start_date: "27 June 2026",
+        last_date: "20 July 2026", exam_date: "25 September 2026",
+        admit_release_date: "21 September 2026", result_date: "29 December 2026",
+        tier_details: "CBT Exam", interview_date: "Not Applicable",
+        fee: ["Technical Assistant: ₹ 750/- (₹ 500/- refund after CBT)", "Technician: ₹ 500/- (₹ 400/- refund after CBT)", "SC/ST/PH/Women: Full refund"],
+        age: ["18-35 Years (as on 20 July 2026)"], total: "26 Posts",
+        vacancy: [["Tech Asst (Electronics)", "06"], ["Tech Asst (Mechanical)", "01"], ["Sci Asst (Computer Sc)", "04"], ["Sci Asst (Maths)", "01"], ["Library Asst-A", "01"], ["Cook-A", "02"], ["Tech-B ITI Elec Mechanic", "08"], ["Tech-B ITI Carpenter", "01"], ["Draughtsman-B Civil", "01"], ["Draughtsman-B Mech", "01"]],
+        eligibility: "Diploma / B.Sc / 10th + ITI (post-wise)",
+        selection: ["CBT Exam", "Skill Test / Interview (where applicable)"],
+        official: "https://www.isro.gov.in/", apply: "https://www.isro.gov.in/",
+        register: "https://www.isro.gov.in/", login: "https://www.isro.gov.in/",
+        syllabus: "https://www.isro.gov.in/", pattern: "https://www.isro.gov.in/",
+        cutoff: "https://www.isro.gov.in/", notification: "https://www.isro.gov.in/",
+        admit: "https://www.isro.gov.in/", result: "https://www.isro.gov.in/",
+        faq: [["Result date?", "29 Dec 2026"], ["Total posts?", "26"]]
+    },
+    "UPSC CDS-I OTA Final Result 2026": {
+        title: "UPSC CDS-I OTA Final Result 2026",
+        intro: "UPSC CDS-I OTA Final Result / Merit List released on 29 December 2026 for 451 posts.",
+        publication_date: "29 December 2026", start_date: "10 December 2025",
+        last_date: "30 December 2025", exam_date: "12 April 2026",
+        admit_release_date: "02 April 2026", result_date: "29 December 2026",
+        tier_details: "Written (08 May 2026) → SSB → Final Result", interview_date: "SSB: Jun–Sep 2026",
+        fee: ["General / OBC / EWS: ₹ 200/-", "SC / ST / Female: ₹ 0/-"],
+        age: ["DOB between 02 Jan 2003 – 01 Jan 2008 (as per post)"], total: "451 Posts",
+        vacancy: [["IMA Dehradun", "100"], ["INA Ezhimala", "26"], ["AFA Hyderabad", "32"], ["OTA (Men)", "275"], ["OTA (Women)", "18"]],
+        eligibility: "Graduation (Engineering for INA/AFA; any stream for IMA/OTA)",
+        selection: ["Written Exam", "SSB Interview", "Medical Test", "Final Merit"],
+        official: "https://upsc.gov.in/", apply: "https://upsconline.gov.in/",
+        register: "https://upsconline.gov.in/", login: "https://upsconline.gov.in/",
+        syllabus: "https://upsc.gov.in/", pattern: "https://upsc.gov.in/",
+        cutoff: "https://upsc.gov.in/", notification: "https://upsc.gov.in/",
+        admit: "https://upsc.gov.in/", result: "https://upsc.gov.in/",
+        faq: [["OTA Final Result?", "29 Dec 2026"], ["Where?", "upsc.gov.in"]]
+    },
+    "SBI Probationary Officers PO Final Result 2026 – Out": {
+        title: "SBI Probationary Officers PO Final Result 2026 – Out",
+        intro: "SBI PO Final Result 2026 declared on 29 December 2026. Interview was conducted on 01 December 2026.",
+        publication_date: "29 December 2026", start_date: "18 June 2026",
+        last_date: "08 July 2026", exam_date: "Pre: 02 August 2026 | Mains: 12 September 2026",
+        admit_release_date: "Pre: 22 July 2026 | Mains: 02 September 2026", result_date: "29 December 2026",
+        tier_details: "Pre Exam → Mains Exam → Group Exercise → Interview", interview_date: "01 December 2026",
+        fee: ["General / OBC / EWS: ₹ 750/-", "SC / ST / PH: ₹ 0/-"],
+        age: ["21-30 Years (as on 01 April 2026)"], total: "1,500 Posts",
+        vacancy: [["General", "588"], ["OBC", "390"], ["EWS", "144"], ["SC", "216+18 backlog"], ["ST", "108+36 backlog"]],
+        eligibility: "Bachelor's Degree in any stream from recognized university",
+        selection: ["Pre Exam", "Mains Exam", "Group Exercise", "Interview"],
+        official: "https://sbi.co.in/", apply: "https://sbi.co.in/careers",
+        register: "https://sbi.co.in/careers", login: "https://sbi.co.in/careers",
+        syllabus: "https://sbi.co.in/", pattern: "https://sbi.co.in/",
+        cutoff: "https://sbi.co.in/", notification: "https://sbi.co.in/",
+        admit: "https://sbi.co.in/", result: "https://sbi.co.in/",
+        faq: [["Final Result?", "29 Dec 2026"], ["Interview date?", "01 Dec 2026"]]
+    },
+    "DRDO CEPTAM-11 Tech-A Final Result 2026": {
+        title: "DRDO CEPTAM-11 Tech-A Final Result 2026",
+        intro: "DRDO CEPTAM-11 Tech-A Final Result declared on 29 December 2026 for 764 posts (STA-B: 561, Tech-A: 203).",
+        publication_date: "29 December 2026", start_date: "11 December 2025",
+        last_date: "11 January 2026", exam_date: "Tier-I: 23 March 2026 | Tier-II: 15 June 2026",
+        admit_release_date: "Tier-I: 20 March 2026 | Tier-II: 12 June 2026", result_date: "29 December 2026",
+        tier_details: "Tier-I Written → Tier-II Written → Trade Test/Skill Test → DV → Medical", interview_date: "Not Applicable",
+        fee: ["Gen/OBC/EWS/MSP (STA): ₹ 750/-", "Gen/OBC/EWS/MSP (Tech-A): ₹ 600/-", "SC/ST/PH/ESM/Female: ₹ 500/-", "Refund after Tier-I: ₹ 500/-"],
+        age: ["18-28 Years (as on 01 January 2026)"], total: "764 Posts",
+        vacancy: [["Senior Technical Assistant-B", "561"], ["Technician-A", "203"]],
+        eligibility: "STA-B: B.Sc / Diploma in Engineering | Tech-A: ITI in relevant trade",
+        selection: ["Tier-I Written", "Tier-II Written", "Trade Test/Skill Test", "Document Verification", "Medical"],
+        official: "https://www.drdo.gov.in/", apply: "https://www.drdo.gov.in/",
+        register: "https://www.drdo.gov.in/", login: "https://www.drdo.gov.in/",
+        syllabus: "https://www.drdo.gov.in/", pattern: "https://www.drdo.gov.in/",
+        cutoff: "https://www.drdo.gov.in/", notification: "https://www.drdo.gov.in/",
+        admit: "https://www.drdo.gov.in/", result: "https://www.drdo.gov.in/",
+        faq: [["Tech-A Result?", "29 Dec 2026"], ["Tier-II Result?", "09 Nov 2026"]]
+    },
+    "UPSSSC Junior Assistant Typing Test Result 2026": {
+        title: "UPSSSC Junior Assistant Typing Test Result 2026",
+        intro: "UPSSSC Junior Assistant Typing Test Result declared on 29 December 2026 for 3,284 posts.",
+        publication_date: "29 December 2026", start_date: "23 December 2024",
+        last_date: "22 January 2025", exam_date: "01 February 2026 | Typing Test: 13 November 2026",
+        admit_release_date: "Exam: 28 January 2026 | Typing: 03 November 2026", result_date: "29 December 2026",
+        tier_details: "Written Exam → Typing Test → Document Verification → Medical", interview_date: "Not Applicable",
+        fee: ["General / OBC / EWS: ₹ 25/-", "SC / ST / PH: ₹ 25/-"],
+        age: ["18-40 Years (as on 01 July 2024)"], total: "3,284 Posts",
+        vacancy: [["General", "1,341"], ["EWS", "273"], ["OBC", "854"], ["SC", "729"], ["ST", "73"]],
+        eligibility: "12th Pass + UPSSSC PET 2023 + Hindi Typing 25 WPM / English 30 WPM + NIELIT CCC",
+        selection: ["Written Exam", "Typing Test", "Document Verification", "Medical"],
+        official: "https://upsssc.gov.in/", apply: "https://upsssc.gov.in/",
+        register: "https://upsssc.gov.in/", login: "https://upsssc.gov.in/",
+        syllabus: "https://upsssc.gov.in/", pattern: "https://upsssc.gov.in/",
+        cutoff: "https://upsssc.gov.in/", notification: "https://upsssc.gov.in/",
+        admit: "https://upsssc.gov.in/", result: "https://upsssc.gov.in/",
+        faq: [["Typing Result?", "29 Dec 2026"], ["Typing date?", "13 Nov 2026"]]
+    },
+    "UPSSSC Junior Analyst Food 2024 Final Result With Marks": {
+        title: "UPSSSC Junior Analyst Food 2024 Final Result With Marks",
+        intro: "UPSSSC Junior Analyst Food 2024 Final Result declared on 25 November 2026 for 417 posts.",
+        publication_date: "25 November 2026", start_date: "15 April 2024",
+        last_date: "15 May 2024", exam_date: "16 February 2025",
+        admit_release_date: "13 February 2025", result_date: "25 November 2026",
+        tier_details: "Preliminary → Mains → Document Verification → Final Merit", interview_date: "Not Applicable",
+        fee: ["General / OBC / EWS: ₹ 25/-", "SC / ST: ₹ 25/-", "PH: ₹ 25/-"],
+        age: ["21-40 Years (as on 01 July 2024)"], total: "417 Posts",
+        vacancy: [["OBC", "141"], ["EWS", "41"], ["General", "168"], ["SC", "87"], ["ST", "07"]],
+        eligibility: "Master's in Chemistry/Biochemistry/Microbiology/Dairy Chemistry/Food Technology OR Veterinary Science + UPSSSC PET 2023",
+        selection: ["Preliminary Examination", "Mains Examination", "Document Verification", "Final Merit"],
+        official: "https://upsssc.gov.in/", apply: "https://upsssc.gov.in/",
+        register: "https://upsssc.gov.in/", login: "https://upsssc.gov.in/",
+        syllabus: "https://upsssc.gov.in/", pattern: "https://upsssc.gov.in/",
+        cutoff: "https://upsssc.gov.in/", notification: "https://upsssc.gov.in/",
+        admit: "https://upsssc.gov.in/", result: "https://upsssc.gov.in/",
+        faq: [["Final Result?", "25 Nov 2026"], ["Exam date?", "16 Feb 2025"]]
+    },
+    "UPCISB UP Cooperative Bank Various Post Final Result 2026": {
+        title: "UPCISB UP Cooperative Bank Various Post Final Result 2026",
+        intro: "UPCISB UP Cooperative Bank Final Result declared on 28 December 2026 for 2,085 posts. Typing Test was on 16 December 2026.",
+        publication_date: "28 December 2026", start_date: "25 April 2026",
+        last_date: "15 May 2026", exam_date: "17-21 September 2026 | Remaining: 14-26 October 2026",
+        admit_release_date: "15 September 2026 | Remaining: 12 October 2026", result_date: "28 December 2026",
+        tier_details: "Online Written → Typing Test → Document Verification → Medical", interview_date: "Not Applicable",
+        fee: ["General / OBC: ₹ 500/-", "SC / ST: ₹ 250/-", "PH: ₹ 0/-"],
+        age: ["21-40 Years (as on 01 January 2026)"], total: "2,085 Posts",
+        vacancy: [["Manager", "65"], ["Junior Manager", "486"], ["Assistant/Cashier", "887"], ["JE (Civil)", "131+80"], ["JE (Electrical)", "07"]],
+        eligibility: "Graduation/Post Graduation/Diploma/ITI (post-wise) + CCC/O Level Computer Certificate",
+        selection: ["Online Written Examination", "Typing Test", "Document Verification", "Medical"],
+        official: "https://upcisb.upsdc.gov.in/", apply: "https://upcisb.upsdc.gov.in/",
+        register: "https://upcisb.upsdc.gov.in/", login: "https://upcisb.upsdc.gov.in/",
+        syllabus: "https://upcisb.upsdc.gov.in/", pattern: "https://upcisb.upsdc.gov.in/",
+        cutoff: "https://upcisb.upsdc.gov.in/", notification: "https://upcisb.upsdc.gov.in/",
+        admit: "https://upcisb.upsdc.gov.in/", result: "https://upcisb.upsdc.gov.in/",
+        faq: [["Final Result?", "28 Dec 2026"], ["Typing Test?", "16 Dec 2026"]]
+    },
+    "CISF ASI Paramedical Staff Answer Key 2026 – Out": {
+        title: "CISF ASI Paramedical Staff Answer Key 2026 – Out",
+        intro: "CISF ASI Paramedical Staff Answer Key released on 29 December 2026. Exam was on 26 December 2026.",
+        publication_date: "29 December 2026", start_date: "08 June 2026",
+        last_date: "07 July 2026", exam_date: "26 December 2026",
+        admit_release_date: "23 December 2026", result_date: "Will Be Updated Soon",
+        tier_details: "Written Exam → PST → Basic Vocational Aptitude Test → DV → Medical", interview_date: "Not Applicable",
+        fee: ["General / OBC / EWS: ₹ 100/-", "SC / ST: ₹ 0/-", "PH: ₹ 0/-"],
+        age: ["18-28 Years (as on 07 July 2026)"], total: "24 Posts",
+        vacancy: [["ASI (Pharmacist)", "18"], ["ASI (X-Ray Technician)", "01"], ["ASI (Lab Technician)", "05"]],
+        eligibility: "12th + Diploma/Degree in Pharmacy/Radiography/DMLT (post-wise)",
+        selection: ["Written Examination", "Physical Standard Test", "Basic Vocational Aptitude Test", "Document Verification", "Medical"],
+        official: "https://cisfrectt.cisf.gov.in/", apply: "https://cisfrectt.cisf.gov.in/",
+        register: "https://cisfrectt.cisf.gov.in/", login: "https://cisfrectt.cisf.gov.in/",
+        syllabus: "https://cisfrectt.cisf.gov.in/", pattern: "https://cisfrectt.cisf.gov.in/",
+        cutoff: "https://cisfrectt.cisf.gov.in/", notification: "https://cisfrectt.cisf.gov.in/",
+        admit: "https://cisfrectt.cisf.gov.in/", result: "https://cisfrectt.cisf.gov.in/",
+        faq: [["Answer Key?", "29 Dec 2026"], ["Exam date?", "26 Dec 2026"]]
+    },
+    "BSF CAPF HC (Ministerial) CBT Result 2026 – Out": {
+        title: "BSF CAPF HC (Ministerial) CBT Result 2026 – Out",
+        intro: "BSF HC (Ministerial) & ASI Stenographer CBT Result declared on 28 December 2026 for 1,752 posts.",
+        publication_date: "28 December 2026", start_date: "09 June 2024",
+        last_date: "08 July 2024", exam_date: "01 – 03 September 2026",
+        admit_release_date: "19 August 2026", result_date: "28 December 2026",
+        tier_details: "Written Exam → Skill Test → Physical Measurement Test → DV → Medical", interview_date: "Not Applicable",
+        fee: ["General / OBC / EWS: ₹ 147.25/-", "SC / ST / PWD: ₹ 0/-"],
+        age: ["18-25 Years (as on 01 August 2024)"], total: "1,752 Posts",
+        vacancy: [["ASI Stenographer", "256"], ["HC Ministerial", "1,496"]],
+        eligibility: "10+2 Pass + Stenography skills (for ASI Steno)",
+        selection: ["Written Exam", "Skill Test", "Physical Measurement Test", "Document Verification", "Medical"],
+        official: "https://bsf.gov.in/", apply: "https://bsf.gov.in/",
+        register: "https://bsf.gov.in/", login: "https://bsf.gov.in/",
+        syllabus: "https://bsf.gov.in/", pattern: "https://bsf.gov.in/",
+        cutoff: "https://bsf.gov.in/", notification: "https://bsf.gov.in/",
+        admit: "https://bsf.gov.in/", result: "https://bsf.gov.in/",
+        faq: [["CBT Result?", "28 Dec 2026"], ["Exam date?", "01-03 Sep 2026"]]
+    },
+    "RRVUNL Junior Engineer JE Result 2026": {
+        title: "RRVUNL Junior Engineer JE Result 2026",
+        intro: "RRVUNL JE, Junior Accountant & Junior Assistant Result declared on 28 December 2026 for 2,005 posts.",
+        publication_date: "28 December 2026", start_date: "05 August 2026",
+        last_date: "31 August 2026", exam_date: "19 – 20 & 22 December 2026",
+        admit_release_date: "15 December 2026", result_date: "28 December 2026",
+        tier_details: "CBT Exam → Typing Test (Jr Assistant) → Medical → DV", interview_date: "Not Applicable",
+        fee: ["General: ₹ 1,000/-", "MBC/BC/EWS: ₹ 500/-", "SC/ST/PH: ₹ 500/-"],
+        age: ["18-40 Years (Jr Accountant/Assistant)", "21-40 Years (JE)"], total: "2,005 Posts",
+        vacancy: [["JEN-I (Electrical)", "727"], ["JEN-I (Mechanical)", "110"], ["JEN-I (Civil)", "32"], ["Junior Accountant", "371"], ["Junior Assistant/Commercial Assistant-II", "765"]],
+        eligibility: "B.E./B.Tech (JE) | B.Com/MBA/M.Com (Accountant) | 10+2 + Computer Qualification (Assistant)",
+        selection: ["CBT Exam", "Typing Test (Jr Assistant)", "Medical Examination", "Document Verification"],
+        official: "https://energy.rajasthan.gov.in/rrvun/", apply: "https://energy.rajasthan.gov.in/rrvun/",
+        register: "https://energy.rajasthan.gov.in/rrvun/", login: "https://energy.rajasthan.gov.in/rrvun/",
+        syllabus: "https://energy.rajasthan.gov.in/rrvun/", pattern: "https://energy.rajasthan.gov.in/rrvun/",
+        cutoff: "https://energy.rajasthan.gov.in/rrvun/", notification: "https://energy.rajasthan.gov.in/rrvun/",
+        admit: "https://energy.rajasthan.gov.in/rrvun/", result: "https://energy.rajasthan.gov.in/rrvun/",
+        faq: [["Result?", "28 Dec 2026"], ["Exam?", "19-20 & 22 Dec 2026"]]
+    },
+    "NTA UGC NET JRF December Answer Key 2026": {
+        title: "NTA UGC NET JRF December Answer Key 2026",
+        intro: "NTA UGC NET JRF December 2026 Answer Key released on 27 December 2026. Exam was held on 14-18 & 21 December 2026.",
+        publication_date: "27 December 2026", start_date: "08 October 2026",
+        last_date: "31 October 2026", exam_date: "14 – 18 & 21 December 2026",
+        admit_release_date: "08 December 2026", result_date: "Will Be Updated Soon",
+        tier_details: "Paper 1 & Paper 2 (Single Exam)", interview_date: "Not Applicable",
+        fee: ["General: ₹ 1,150/-", "OBC-NCL/EWS: ₹ 600/-", "SC/ST: ₹ 325/-", "Late Fee: ₹ 500/-"],
+        age: ["Maximum 30 Years for JRF (no limit for Assistant Professor)"], total: "NET Qualifying (No fixed posts)",
+        vacancy: [],
+        eligibility: "Master's Degree with 55% marks (50% for SC/ST/OBC-NCL/PwBD)",
+        selection: ["Paper 1", "Paper 2"],
+        official: "https://ugcnet.nta.nic.in/", apply: "https://ugcnet.nta.nic.in/",
+        register: "https://ugcnet.nta.nic.in/", login: "https://ugcnet.nta.nic.in/",
+        syllabus: "https://ugcnet.nta.nic.in/", pattern: "https://ugcnet.nta.nic.in/",
+        cutoff: "https://ugcnet.nta.nic.in/", notification: "https://ugcnet.nta.nic.in/",
+        admit: "https://ugcnet.nta.nic.in/", result: "https://ugcnet.nta.nic.in/",
+        faq: [["Answer Key?", "27 Dec 2026"], ["Exam dates?", "14-18 & 21 Dec 2026"]]
+    },
+    "ONGC Apprentice Result 2026": {
+        title: "ONGC Apprentice Result 2026",
+        intro: "ONGC Apprentice Merit List released on 26 December 2026 for 3,047 posts. No exam fee.",
+        publication_date: "26 December 2026", start_date: "29 October 2026",
+        last_date: "20 November 2026", exam_date: "Not Applicable (Merit-based)",
+        admit_release_date: "Not Applicable", result_date: "26 December 2026",
+        tier_details: "Merit List → Document Verification → Medical", interview_date: "Not Applicable",
+        fee: ["No Fee for All Candidates: ₹ 0/-"],
+        age: ["18-24 Years (Born between 06/11/2002 and 06/11/2008)"], total: "3,047 Posts",
+        vacancy: [["Trade / Diploma / Graduate Apprentice", "3,047"]],
+        eligibility: "10th / ITI / Diploma / Graduation in relevant field",
+        selection: ["Merit List", "Document Verification", "Medical Examination"],
+        official: "https://www.ongc.in/", apply: "https://www.ongc.in/",
+        register: "https://www.ongc.in/", login: "https://www.ongc.in/",
+        syllabus: "https://www.ongc.in/", pattern: "https://www.ongc.in/",
+        cutoff: "https://www.ongc.in/", notification: "https://www.ongc.in/",
+        admit: "https://www.ongc.in/", result: "https://www.ongc.in/",
+        faq: [["Merit List?", "26 Dec 2026"], ["Fee?", "₹ 0 (Free)"]]
+    },
+    "UP Police Constable Online Form 2026 (2954 Posts)": {
+        title: "UP Police Constable Online Form 2026 (2954 Posts)",
+        intro: "UP Police Constable 2026 online form LIVE for 2954 posts. Apply at uppbpb.gov.in till 10 January 2027.",
+        publication_date: "11 December 2026", start_date: "11 December 2026",
+        last_date: "10 January 2027", exam_date: "Notify Later",
+        admit_release_date: "Before Exam", result_date: "Will Be Updated Soon",
+        tier_details: "Written → PST → PET → DV → Medical", interview_date: "Not Applicable",
+        fee: ["General / EWS / OBC: ₹ 500/-", "SC / ST: ₹ 400/-"],
+        age: ["Male: 18-22 Years", "Female: 18-25 Years"], total: "2,954 Posts",
+        vacancy: [["General", "1,185"], ["EWS", "295"], ["OBC", "797"], ["SC", "619"], ["ST", "58"]],
+        eligibility: "12th (Intermediate) Pass",
+        selection: ["Written Exam", "PST", "PET", "Document Verification", "Medical Test"],
+        official: "https://uppbpb.gov.in/", apply: "https://uppbpb.gov.in/",
+        register: "https://uppbpb.gov.in/", login: "https://uppbpb.gov.in/",
+        syllabus: "https://uppbpb.gov.in/", pattern: "https://uppbpb.gov.in/",
+        cutoff: "https://uppbpb.gov.in/", notification: "https://uppbpb.gov.in/",
+        admit: "https://uppbpb.gov.in/", result: "https://uppbpb.gov.in/",
+        faq: [["Last date?", "10 Jan 2027"], ["Fee?", "₹ 500 (Gen) / ₹ 400 (SC/ST)"]]
+    },
+        "UP Police SI Online Form 2026 (1668 Posts)": {
+        title: "UP Police SI Online Form 2026 (1668 Posts)",
+        intro: "UP Police Sub Inspector 2026 online form LIVE for 1668 posts. Apply at uppbpb.gov.in till 04 January 2027.",
+        publication_date: "05 December 2026",
+        start_date: "05 December 2026",
+        last_date: "04 January 2027",
+        exam_date: "Notify Later",
+        admit_release_date: "Before Exam",
+        result_date: "Will Be Updated Soon",
+        tier_details: "Written → PET → PST → DV → Medical",
+        interview_date: "Not Applicable",
+        fee: ["General / EWS / OBC: ₹ 500/-", "SC / ST: ₹ 400/-"],
+        age: ["21-28 Years (as on 01 July 2026)"],
+        total: "1,668 Posts",
+        vacancy: [["SI (Civil Police)", "115"], ["Platoon Cmdr / SI (Civil)", "1,513"], ["SI/PC (Special Security Force)", "40"]],
+        eligibility: "Graduation (Bachelor's) from recognized university",
+        selection: ["Written Exam", "PET", "PST", "Document Verification", "Medical Test"],
+        official: "https://uppbpb.gov.in/",
+        apply: "https://uppbpb.gov.in/",
+        register: "https://uppbpb.gov.in/",
+        login: "https://uppbpb.gov.in/",
+        syllabus: "https://uppbpb.gov.in/",
+        pattern: "https://uppbpb.gov.in/",
+        cutoff: "https://uppbpb.gov.in/",
+        notification: "https://uppbpb.gov.in/",
+        admit: "https://uppbpb.gov.in/",
+        result: "https://uppbpb.gov.in/",
+        faq: [["Last date?", "04 Jan 2027"], ["Qualification?", "Graduation mandatory"]]
+    },
+    "UP RTE Online Form 2027": {
+        title: "UP RTE Free Admission Online Form 2027",
+        intro: "UP RTE (Nursery/LKG/UKG/Class 1) free admission — Round 1 opens 01 Jan 2027. No fee. Apply at rte25.upsdc.gov.in",
+        publication_date: "18 December 2026",
+        start_date: "01 January 2027 (Round 1)",
+        last_date: "12 January 2027 (Round 1) | R2: 01–12 Feb | R3: 01–12 Mar 2027",
+        exam_date: "Lottery: 24 Jan / 24 Feb / 24 Mar 2027",
+        admit_release_date: "Not Applicable (Lottery based)",
+        result_date: "24 January 2027 (Round 1)",
+        tier_details: "Online Form → Lottery → Admission",
+        interview_date: "Not Applicable",
+        fee: ["No Application Fee for any candidate: ₹ 0/-"],
+        age: ["Nursery 3–4 yr", "LKG 4–5 yr", "UKG 5–6 yr", "Class 1 6–7 yr (as on 01 April 2027)"],
+        total: "25% seats in ~68,000 private schools",
+        vacancy: [],
+        eligibility: "EWS / Disadvantaged / Orphan / specially-able child (RTE Act). Income & residence proof required.",
+        selection: ["Lottery Based Selection"],
+        official: "https://rte25.upsdc.gov.in/",
+        apply: "https://rte25.upsdc.gov.in/",
+        register: "https://rte25.upsdc.gov.in/",
+        login: "https://rte25.upsdc.gov.in/",
+        syllabus: "https://rte25.upsdc.gov.in/",
+        pattern: "https://rte25.upsdc.gov.in/",
+        cutoff: "https://rte25.upsdc.gov.in/",
+        notification: "https://rte25.upsdc.gov.in/",
+        admit: "https://rte25.upsdc.gov.in/",
+        result: "https://rte25.upsdc.gov.in/",
+                faq: [["Round 1 last date?", "12 Jan 2027"], ["Fee?", "₹ 0 (Free)"], ["Site?", "rte25.upsdc.gov.in"]]
+    },
+    "RRB NTPC Graduate Level Final Result 2026": {
+        title: "RRB NTPC Graduate Level Final Result 2026",
+        intro: "RRB NTPC Graduate Level Final Result declared on 18 December 2026 for 5,810 posts. CBT-II was on 10 July 2026.",
+        publication_date: "18 December 2026",
+        start_date: "21 October 2025",
+        last_date: "27 November 2025",
+        exam_date: "CBT-I: 16-27 Mar 2026 | CBT-II: 10 Jul 2026",
+        admit_release_date: "CBT-I: 12 Mar 2026 | CBT-II: 06 Jul 2026",
+        result_date: "18 December 2026",
+        tier_details: "CBT-1 → CBT-2 → Skill/Typing Test → DV → Medical",
+        interview_date: "Not Applicable",
+        fee: ["General/OBC/EWS: ₹ 500/-", "SC/ST/EBC/Female: ₹ 250/-", "Refund after CBT-1: ₹ 400/- (Gen/OBC), ₹ 250/- (others)"],
+        age: ["18-33 Years (as on 01 Jan 2026)"],
+        total: "5,810 Posts",
+        vacancy: [["Chief Commercial-cum-Ticket Supervisor", "161"], ["Station Master", "615"], ["Goods Train Manager", "3,416"], ["Junior Accounts Assistant Cum Typist", "921"], ["Senior Clerk Cum Typist", "638"], ["Traffic Assistant", "59"]],
+        eligibility: "Graduation from recognized University (typing proficiency for JAA/CT)",
+        selection: ["CBT-1", "CBT-2", "Skill Test/Typing Test/Aptitude Test", "Document Verification", "Medical Examination"],
+        official: "https://www.rrbapply.gov.in/",
+        apply: "https://www.rrbapply.gov.in/",
+        register: "https://www.rrbapply.gov.in/",
+        login: "https://www.rrbapply.gov.in/",
+        syllabus: "https://www.rrbapply.gov.in/",
+        pattern: "https://www.rrbapply.gov.in/",
+        cutoff: "https://www.rrbapply.gov.in/",
+        notification: "https://www.rrbapply.gov.in/",
+        admit: "https://www.rrbapply.gov.in/",
+        result: "https://www.rrbapply.gov.in/",
+        faq: [["Final Result?", "18 Dec 2026"], ["Total posts?", "5,810"]]
+    },
+    "SSC GD Constable PET / PST Result 2026": {
+        title: "SSC GD Constable PET / PST Result 2026",
+        intro: "SSC GD Constable PET/PST Result declared on 24 December 2026 for 25,487 posts in BSF, CISF, ITBP, CRPF, NCB, SSF, Assam Rifles.",
+        publication_date: "24 December 2026",
+        start_date: "01 December 2025",
+        last_date: "31 December 2025",
+        exam_date: "27 April – 30 May 2026",
+        admit_release_date: "24 April 2026",
+        result_date: "24 December 2026",
+        tier_details: "CBT → PET/PST → DV → Medical",
+        interview_date: "Not Applicable",
+        fee: ["General/EWS/OBC: ₹ 100/-", "SC/ST/Female: ₹ 0/-", "Correction (1st): ₹ 200/-", "Correction (2nd): ₹ 500/-"],
+        age: ["18-23 Years (as on 01 Jan 2026)"],
+        total: "25,487 Posts",
+        vacancy: [["General (Male)", "10,198"], ["General (Female)", "904"], ["EWS (Male)", "2,416"], ["EWS (Female)", "189"], ["OBC (Male)", "5,329"], ["OBC (Female)", "436"], ["SC (Male)", "3,433"], ["SC (Female)", "269"], ["ST (Male)", "2,091"], ["ST (Female)", "222"]],
+        eligibility: "10th Pass from recognized Board",
+        selection: ["CBT Written Exam", "PET and PST Test", "Document Verification", "Medical Examination"],
+        official: "https://ssc.nic.in/",
+        apply: "https://ssc.nic.in/",
+        register: "https://ssc.nic.in/",
+        login: "https://ssc.nic.in/",
+        syllabus: "https://ssc.nic.in/",
+        pattern: "https://ssc.nic.in/",
+        cutoff: "https://ssc.nic.in/",
+        notification: "https://ssc.nic.in/",
+        admit: "https://ssc.nic.in/",
+        result: "https://ssc.nic.in/",
+        faq: [["PET/PST Result?", "24 Dec 2026"], ["Total posts?", "25,487"]]
+    },
+    "SSC JHT 2025 Paper-II Marks – Out": {
+        title: "SSC JHT 2025 Paper-II Marks – Out",
+        intro: "SSC JHT/JT/CHT 2025 Paper-II Marks released on 23 December 2026 for 457 posts. Final Result was on 14 Dec 2026.",
+        publication_date: "23 December 2026",
+        start_date: "05 June 2025",
+        last_date: "26 June 2025",
+        exam_date: "Paper-I: 12 Aug 2025 | Paper-II: 14 Dec 2025",
+        admit_release_date: "Paper-II: 12 Dec 2025",
+        result_date: "23 December 2026",
+        tier_details: "Paper-I (CBT) → Paper-II (Descriptive) → Skill Test",
+        interview_date: "Not Applicable",
+        fee: ["General/OBC/EWS: ₹ 100/-", "SC/ST/Female/PH: ₹ 0/-"],
+        age: ["18-27 Years (JHT) | 18-30 Years (Senior Translator)"],
+        total: "457 Posts",
+        vacancy: [["Junior Hindi Translator & Senior Hindi Translator", "457"]],
+        eligibility: "Master's in Hindi/English with other as compulsory subject OR Master's in any subject with English medium + Hindi at graduation + Translation Diploma/2 yrs experience",
+        selection: ["CBT (Paper-I)", "Descriptive (Paper-II)", "Skill Test"],
+        official: "https://ssc.nic.in/",
+        apply: "https://ssc.nic.in/",
+        register: "https://ssc.nic.in/",
+        login: "https://ssc.nic.in/",
+        syllabus: "https://ssc.nic.in/",
+        pattern: "https://ssc.nic.in/",
+        cutoff: "https://ssc.nic.in/",
+        notification: "https://ssc.nic.in/",
+        admit: "https://ssc.nic.in/",
+        result: "https://ssc.nic.in/",
+        faq: [["Paper-II Marks?", "23 Dec 2026"], ["Total posts?", "457"]]
+    },
+    "SSC CHSL 10+2 Tier-I Admit Card 2026": {
+        title: "SSC CHSL 10+2 Tier-I Admit Card 2026",
+        intro: "SSC CHSL 10+2 Tier-I Admit Card released for 2,536 posts. Download from ssc.nic.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Tier-I → Tier-II → Skill Test → DV",
+        interview_date: "Not Applicable",
+        fee: ["General/OBC/EWS: ₹ 100/-", "SC/ST/Female: ₹ 0/-"],
+        age: ["18-27 Years"],
+        total: "2,536 Posts",
+        vacancy: [],
+        eligibility: "12th Pass from recognized Board",
+        selection: ["Tier-I (CBT)", "Tier-II (Descriptive)", "Skill Test", "Document Verification"],
+        official: "https://ssc.nic.in/",
+        apply: "https://ssc.nic.in/",
+        register: "https://ssc.nic.in/",
+        login: "https://ssc.nic.in/",
+        syllabus: "https://ssc.nic.in/",
+        pattern: "https://ssc.nic.in/",
+        cutoff: "https://ssc.nic.in/",
+        notification: "https://ssc.nic.in/",
+        admit: "https://ssc.nic.in/",
+        result: "https://ssc.nic.in/",
+        faq: [["Posts?", "2,536"], ["Site?", "ssc.nic.in"]]
+    },
+    "IBPS Clerk (CSA) 16th Mains Admit Card 2026": {
+        title: "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+        intro: "IBPS Clerk (CSA) 16th Mains Admit Card released for 11,403 posts. Download from ibps.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Prelims → Mains",
+        interview_date: "Not Applicable",
+        fee: ["General/OBC/EWS: ₹ 850/-", "SC/ST/PH: ₹ 175/-"],
+        age: ["20-28 Years"],
+        total: "11,403 Posts",
+        vacancy: [],
+        eligibility: "Graduation in any discipline",
+        selection: ["Prelims", "Mains"],
+        official: "https://www.ibps.in/",
+        apply: "https://www.ibps.in/",
+        register: "https://www.ibps.in/",
+        login: "https://www.ibps.in/",
+        syllabus: "https://www.ibps.in/",
+        pattern: "https://www.ibps.in/",
+        cutoff: "https://www.ibps.in/",
+        notification: "https://www.ibps.in/",
+        admit: "https://www.ibps.in/",
+        result: "https://www.ibps.in/",
+        faq: [["Posts?", "11,403"], ["Site?", "ibps.in"]]
+    },
+    "RRB NTPC 10+2 UG Admit Card 2026": {
+        title: "RRB NTPC 10+2 UG Admit Card 2026",
+        intro: "RRB NTPC 10+2 UG Admit Card released for 1,688 posts. Download from rrbapply.gov.in",
+        publication_date: "2026",
+        start_date: "2025",
+        last_date: "2025",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "CBT-1 → CBT-2 → Skill Test → DV → Medical",
+        interview_date: "Not Applicable",
+        fee: ["General/OBC/EWS: ₹ 500/-", "SC/ST/Female: ₹ 250/-"],
+        age: ["18-30 Years"],
+        total: "1,688 Posts",
+        vacancy: [],
+        eligibility: "12th Pass + ITI/Diploma",
+        selection: ["CBT-1", "CBT-2", "Skill Test", "Document Verification", "Medical"],
+        official: "https://www.rrbapply.gov.in/",
+        apply: "https://www.rrbapply.gov.in/",
+        register: "https://www.rrbapply.gov.in/",
+        login: "https://www.rrbapply.gov.in/",
+        syllabus: "https://www.rrbapply.gov.in/",
+        pattern: "https://www.rrbapply.gov.in/",
+        cutoff: "https://www.rrbapply.gov.in/",
+        notification: "https://www.rrbapply.gov.in/",
+        admit: "https://www.rrbapply.gov.in/",
+        result: "https://www.rrbapply.gov.in/",
+        faq: [["Posts?", "1,688"], ["Site?", "rrbapply.gov.in"]]
+    },
+    "HSSC Police Constable PST Admit Card 2026": {
+        title: "HSSC Police Constable PST Admit Card 2026",
+        intro: "HSSC Police Constable PST Admit Card released for 5,500 posts. Download from hssc.gov.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Written → PST → DV → Medical",
+        interview_date: "Not Applicable",
+        fee: ["General: ₹ 500/-", "SC/BC: ₹ 250/-", "ESM: ₹ 250/-"],
+        age: ["18-25 Years (Male)", "18-35 Years (Female)"],
+        total: "5,500 Posts",
+        vacancy: [],
+        eligibility: "12th Pass",
+        selection: ["Written Exam", "Physical Standard Test", "Document Verification", "Medical"],
+        official: "https://hssc.gov.in/",
+        apply: "https://hssc.gov.in/",
+        register: "https://hssc.gov.in/",
+        login: "https://hssc.gov.in/",
+        syllabus: "https://hssc.gov.in/",
+        pattern: "https://hssc.gov.in/",
+        cutoff: "https://hssc.gov.in/",
+        notification: "https://hssc.gov.in/",
+        admit: "https://hssc.gov.in/",
+        result: "https://hssc.gov.in/",
+        faq: [["Posts?", "5,500"], ["Site?", "hssc.gov.in"]]
+    },
+    "BPSC School Teacher TRE 4.0 Exam Date 2027": {
+        title: "BPSC School Teacher TRE 4.0 Exam Date 2027",
+        intro: "BPSC School Teacher TRE 4.0 Exam Date announced for 33,320 posts. Check bpsc.bih.nic.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2027",
+        admit_release_date: "2027",
+        result_date: "2027",
+        tier_details: "Written Exam",
+        interview_date: "Not Applicable",
+        fee: ["General: ₹ 600/-", "OBC: ₹ 150/-", "SC/ST: ₹ 150/-"],
+        age: ["20-37 Years (Male)", "20-40 Years (Female)"],
+        total: "33,320 Posts",
+        vacancy: [],
+        eligibility: "B.Ed/D.El.Ed + Graduation",
+        selection: ["Written Exam"],
+        official: "https://bpsc.bih.nic.in/",
+        apply: "https://bpsc.bih.nic.in/",
+        register: "https://bpsc.bih.nic.in/",
+        login: "https://bpsc.bih.nic.in/",
+        syllabus: "https://bpsc.bih.nic.in/",
+        pattern: "https://bpsc.bih.nic.in/",
+        cutoff: "https://bpsc.bih.nic.in/",
+        notification: "https://bpsc.bih.nic.in/",
+        admit: "https://bpsc.bih.nic.in/",
+        result: "https://bpsc.bih.nic.in/",
+        faq: [["Posts?", "33,320"], ["Site?", "bpsc.bih.nic.in"]]
+    },
+    "ISRO URSC Various Post Admit Card 2026": {
+        title: "ISRO URSC Various Post Admit Card 2026",
+        intro: "ISRO URSC Various Post Admit Card released for 61 posts. Download from isro.gov.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Written Exam → Skill Test → DV",
+        interview_date: "Not Applicable",
+        fee: ["General/OBC: ₹ 250/-", "SC/ST: ₹ 0/-", "Female: ₹ 0/-"],
+        age: ["18-35 Years"],
+        total: "61 Posts",
+        vacancy: [],
+        eligibility: "Diploma/Degree in relevant field",
+        selection: ["Written Exam", "Skill Test", "Document Verification"],
+        official: "https://www.isro.gov.in/",
+        apply: "https://www.isro.gov.in/",
+        register: "https://www.isro.gov.in/",
+        login: "https://www.isro.gov.in/",
+        syllabus: "https://www.isro.gov.in/",
+        pattern: "https://www.isro.gov.in/",
+        cutoff: "https://www.isro.gov.in/",
+        notification: "https://www.isro.gov.in/",
+        admit: "https://www.isro.gov.in/",
+        result: "https://www.isro.gov.in/",
+        faq: [["Posts?", "61"], ["Site?", "isro.gov.in"]]
+    },
+    "UPSC Principal, Vice Principal Admit Card 2026": {
+        title: "UPSC Principal, Vice Principal Admit Card 2026",
+        intro: "UPSC Principal, Vice Principal Admit Card released for 828 posts. Download from upsc.gov.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Written Exam → Interview",
+        interview_date: "2026",
+        fee: ["General/OBC: ₹ 25/-", "SC/ST/Female: ₹ 0/-"],
+        age: ["As per UPSC rules"],
+        total: "828 Posts",
+        vacancy: [],
+        eligibility: "Post Graduation + B.Ed",
+        selection: ["Written Exam", "Interview"],
+        official: "https://upsc.gov.in/",
+        apply: "https://upsc.gov.in/",
+        register: "https://upsc.gov.in/",
+        login: "https://upsc.gov.in/",
+        syllabus: "https://upsc.gov.in/",
+        pattern: "https://upsc.gov.in/",
+        cutoff: "https://upsc.gov.in/",
+        notification: "https://upsc.gov.in/",
+        admit: "https://upsc.gov.in/",
+        result: "https://upsc.gov.in/",
+        faq: [["Posts?", "828"], ["Site?", "upsc.gov.in"]]
+    },
+    "Bihar BPSC 72 Pre New Exam Date 2026": {
+        title: "Bihar BPSC 72 Pre New Exam Date 2026",
+        intro: "Bihar BPSC 72nd Pre New Exam Date announced for 1,230 posts. Check bpsc.bih.nic.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Prelims → Mains → Interview",
+        interview_date: "2027",
+        fee: ["General: ₹ 600/-", "OBC: ₹ 150/-", "SC/ST: ₹ 150/-"],
+        age: ["20-37 Years (Male)", "20-40 Years (Female)"],
+        total: "1,230 Posts",
+        vacancy: [],
+        eligibility: "Graduation",
+        selection: ["Prelims", "Mains", "Interview"],
+        official: "https://bpsc.bih.nic.in/",
+        apply: "https://bpsc.bih.nic.in/",
+        register: "https://bpsc.bih.nic.in/",
+        login: "https://bpsc.bih.nic.in/",
+        syllabus: "https://bpsc.bih.nic.in/",
+        pattern: "https://bpsc.bih.nic.in/",
+        cutoff: "https://bpsc.bih.nic.in/",
+        notification: "https://bpsc.bih.nic.in/",
+        admit: "https://bpsc.bih.nic.in/",
+        result: "https://bpsc.bih.nic.in/",
+        faq: [["Posts?", "1,230"], ["Site?", "bpsc.bih.nic.in"]]
+    },
+    "SIDBI Assistant Manager Admit Card 2026": {
+        title: "SIDBI Assistant Manager Admit Card 2026",
+        intro: "SIDBI Assistant Manager Admit Card released for 68 posts. Download from sidbi.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Online Exam → Interview",
+        interview_date: "2026",
+        fee: ["General/OBC: ₹ 850/-", "SC/ST/PH: ₹ 175/-"],
+        age: ["21-30 Years"],
+        total: "68 Posts",
+        vacancy: [],
+        eligibility: "Graduation/Post Graduation in relevant field",
+        selection: ["Online Exam", "Interview"],
+        official: "https://www.sidbi.in/",
+        apply: "https://www.sidbi.in/",
+        register: "https://www.sidbi.in/",
+        login: "https://www.sidbi.in/",
+        syllabus: "https://www.sidbi.in/",
+        pattern: "https://www.sidbi.in/",
+        cutoff: "https://www.sidbi.in/",
+        notification: "https://www.sidbi.in/",
+        admit: "https://www.sidbi.in/",
+        result: "https://www.sidbi.in/",
+        faq: [["Posts?", "68"], ["Site?", "sidbi.in"]]
+    },
+    "UKPSC Lower PCS Pre Admit Card 2026": {
+        title: "UKPSC Lower PCS Pre Admit Card 2026",
+        intro: "UKPSC Lower PCS Pre Admit Card released for 54 posts. Download from ukpsc.gov.in",
+        publication_date: "2026",
+        start_date: "2026",
+        last_date: "2026",
+        exam_date: "2026",
+        admit_release_date: "2026",
+        result_date: "2026",
+        tier_details: "Prelims → Mains → Interview",
+        interview_date: "2027",
+        fee: ["General: ₹ 200/-", "OBC: ₹ 100/-", "SC/ST: ₹ 50/-"],
+        age: ["21-42 Years"],
+        total: "54 Posts",
+        vacancy: [],
+        eligibility: "Graduation",
+        selection: ["Prelims", "Mains", "Interview"],
+        official: "https://ukpsc.gov.in/",
+        apply: "https://ukpsc.gov.in/",
+        register: "https://ukpsc.gov.in/",
+        login: "https://ukpsc.gov.in/",
+        syllabus: "https://ukpsc.gov.in/",
+        pattern: "https://ukpsc.gov.in/",
+        cutoff: "https://ukpsc.gov.in/",
+        notification: "https://ukpsc.gov.in/",
+        admit: "https://ukpsc.gov.in/",
+        result: "https://ukpsc.gov.in/",
+        faq: [["Posts?", "54"], ["Site?", "ukpsc.gov.in"]]
+    },
+    "NCL HEMM Result 2026": {
+        title: "NCL HEMM Result 2026",
+        intro: "NCL (Northern Coalfields) HEMM Operator, Paramedical Staff & Overseer Result declared on 24 December 2026 for 577 posts.",
+        publication_date: "24 December 2026",
+        start_date: "09 April 2026",
+        last_date: "01 May 2026",
+        exam_date: "06 July 2026",
+        admit_release_date: "26 June 2026",
+        result_date: "24 December 2026",
+        tier_details: "Computer Based Test → Medical → DV",
+        interview_date: "Not Applicable",
+        fee: ["UR/OBC(NCL)/EWS: ₹ 1,000/- + ₹ 180 GST", "SC/ST/ESM/PwBD: ₹ 0/-"],
+        age: ["18-30 Years (as on 01 May 2026)"],
+        total: "577 Posts",
+        vacancy: [["Dumper Operator", "308"], ["Grader Operator", "34"], ["Dozer Operator", "52"], ["Crane Operator", "17"], ["Pay Loader Operator", "18"], ["Surface Minor Operator", "43"], ["Staff Nurse", "47"], ["Pharmacist", "04"], ["Overseer (Civil)", "30"]],
+        eligibility: "HEMM: 10th + HMV License | Staff Nurse: 10+2 + B.Sc Nursing/GNM | Overseer: 10th + 3-yr Civil Diploma",
+        selection: ["Computer Based Test", "Medical Examination", "Document Verification"],
+        official: "https://www.nclcil.in/",
+        apply: "https://www.nclcil.in/",
+        register: "https://www.nclcil.in/",
+        login: "https://www.nclcil.in/",
+        syllabus: "https://www.nclcil.in/",
+        pattern: "https://www.nclcil.in/",
+        cutoff: "https://www.nclcil.in/",
+        notification: "https://www.nclcil.in/",
+        admit: "https://www.nclcil.in/",
+        result: "https://www.nclcil.in/",
+        faq: [["Result?", "24 Dec 2026"], ["Total posts?", "577"]]
+    },
+    "MPESB MP Police HC Computer and ASI Computer Practical Final Result 2026": {
+        title: "MPESB MP Police HC Computer and ASI Computer Practical Final Result 2026",
+        intro: "MPESB MP Police HC Computer & ASI Computer Practical Final Result declared on 26 December 2026 for 89 posts.",
+        publication_date: "26 December 2026",
+        start_date: "05 February 2026",
+        last_date: "19 February 2026",
+        exam_date: "24 March 2026 (Written) | Practical: Sep 2026",
+        admit_release_date: "18 March 2026",
+        result_date: "26 December 2026",
+        tier_details: "Written Exam → Physical Test → Practical → DV → Medical",
+        interview_date: "Not Applicable",
+        fee: ["General: ₹ 500/-", "OBC/SC/ST/EWS/PH: ₹ 250/-", "Correction: ₹ 20/-"],
+        age: ["18-33 Years (as on 19 Feb 2026)"],
+        total: "89 Posts",
+        vacancy: [["ASI (Computer)", "14"], ["Head Constable (Computer)", "75"]],
+        eligibility: "ASI: Degree/Diploma in Computer Engineering | HC: 12th + PCM + Computer Diploma",
+        selection: ["Written Exam", "Physical Test", "Document Verification", "Medical Examination"],
+        official: "https://esb.mp.gov.in/",
+        apply: "https://esb.mp.gov.in/",
+        register: "https://esb.mp.gov.in/",
+        login: "https://esb.mp.gov.in/",
+        syllabus: "https://esb.mp.gov.in/",
+        pattern: "https://esb.mp.gov.in/",
+        cutoff: "https://esb.mp.gov.in/",
+        notification: "https://esb.mp.gov.in/",
+        admit: "https://esb.mp.gov.in/",
+        result: "https://esb.mp.gov.in/",
+        faq: [["Final Result?", "26 Dec 2026"], ["Total posts?", "89"]]
+    }
+    };
+
+    const viewMoreCategories = {
+    'Resalts': ['UPSSSC PET Result 2026 – Out','RRB ALP CEN 01/2026 Result / Score Card 2026 – Out','Railway RRB Technician Grade-III Result / Score Card 2026 – Out','ISRO ISTRAC Various Post Result 2026','UPSC CDS-I OTA Final Result 2026','SBI Probationary Officers PO Final Result 2026 – Out','DRDO CEPTAM-11 Tech-A Final Result 2026','UPSSSC Junior Assistant Typing Test Result 2026','UPSSSC Junior Analyst Food 2024 Final Result With Marks','UPCISB UP Cooperative Bank Various Post Final Result 2026','CISF ASI Paramedical Staff Answer Key 2026 – Out','BSF CAPF HC (Ministerial) CBT Result 2026 – Out','RRVUNL Junior Engineer JE Result 2026','NTA UGC NET JRF December Answer Key 2026','ONGC Apprentice Result 2026','MPESB MP Police HC Computer and ASI Computer Practical Final Result 2026','RRB NTPC Graduate Level Final Result 2026','UIICL Administrative Officers AO Mains Result 2026','UPESSC UP TGT Answer Key 2026','SSC GD Constable PET / PST Result 2026','NCL HEMM Result 2026','Delhi High Court SPA Typing Test Result 2026','UPSSSC Regional Youth Welfare Officer Eligibility Result 2026','UPSSSC Sports Directorate Eligibility Result 2026','SSC JHT 2025 Paper-II Marks – Out'],
+    'Latest Jobs': ['CM Kamal Yojana UP 2026','Railway RRB Group D Online Form 2027 (35,600 Posts)','UPSRTC Bus Conductor Online Form 2027 (4087 Posts)','UP Police Constable Online Form 2026 (2954 Posts)','CGPSC State Service Exam SSE Online Form 2027','UPTET Exam 2027 Online Form – Last Date Today','UKSSSC Constable Various Post Online Form 2026 – Last Date Today','Railway RRC SER Apprentice Online Form 2027 (3565 Posts)','Assam Rifles Technical / Tradesman Online Form 2026 – Re-Open','Railway RRC WR Apprentice Online Form 2027 (6473 Posts)','UP Police SI Online Form 2026 (1668 Posts)','BPSC AEDO Online Form 2026','SBI SCO Rajbhasha Adhikari Online Form 2026 – Last Date Today','MPPSC Pre 2027 Online Form','OICL Administrative Officer Online Form 2027','LIC HFL Junior Assistant Online Form 2027','Bihar BSEB DElEd 2027 Online Form','United Insurance UIIC Assistant Online Form 2026','UP Police SI Confidential ASI Clerk, Accounts Online Form 2026','CRPF Paramedical Staff Online Form 2027','Allahabad High Court UPHJS Online Form 2027','Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form','Indian Army SSC Technical 69th Women October 2027 Online Form','Indian Army SSC Technical 69th Men October 2027 Online Form','Indian Navy SSC Officer January 2028 Batch Online Form'],
+    'Admit Cards': ['NTA JEE Mains Session I Exam City Details 2027 – Out','RRB NTPC 10+2 UG Admit Card 2026','Haryana Special TET Exam Date 2027','HSSC Police Constable PST Admit Card 2026','BPSC School Teacher TRE 4.0 Exam Date 2027','SSC Combined Hindi Translators JHT Paper-II Exam Date 2027','Railway RRB Isolated Categories Application Status 2026 – Out','UPESSC UP Principal Inter Level Exam City Details 2026','UPESSC UP Headmaster Exam City Details 2026','SSC CHSL 10+2 Tier-I Admit Card 2026','ISRO URSC Various Post Admit Card 2026','UPSC Principal, Vice Principal Admit Card 2026','Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026','UPSSSC Inter (12th) Level Exam Date 2026','IBPS Clerk (CSA) 16th Mains Admit Card 2026','RRB Section Controller CBAT Exam Date 2026 – Out','Bihar BPSC 72 Pre New Exam Date 2026','ISRO SDSC SHAR Various Post Exam Date 2026','NTA NIFTEE 2027 Exam City Details','NBEMS Group A, B & C Various Post Skill Test Date 2026','RRB NTPC Graduate Level Admit Card 2026','SIDBI Assistant Manager Admit Card 2026','Bihar Board Class 10th / 12th Model Question Paper 2027','UKPSC Lower PCS Pre Admit Card 2026'],
+    'Answer Key': ['Haryana HTET Answer Key 2026 – Out','Supreme Court Junior Court Attendant Answer Key 2026 – Out','MPESB Primary and Secondary Teachers MSPSTET Answer Key 2026','Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out','Supreme Court SCI Court Assistant Answer Key 2026 – Out','UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026','UPSSSC Auditor / Assistant Accountant Answer Key 2026','UPSSSC Veterinary Pharmacist Answer Key 2026','UPSSSC Livestock Extension Officer Answer Key 2026','UPSSSC Computer Operator Answer Key 2026','UP PGT Teacher Answer Key 2026 – Out','RSSB CET 12th Level Answer Key 2026'],
+    'Admission': ['Bihar BSEB DElEd 2027 Online Form','NTA CMAT 2027 Online Form','KVS Class 1 Online Form 2027','NTA CUET PG Online Form 2027','UP RTE Online Form 2027','UP Polytechnic JEECUP 2027 Online Form','UP Free TABLET / Laptop E KYC Portal 2026','NTA AISSEE 2027 Online Form','Bihar BSEB DELED Spot Admission 2025-27','BCECE Mop-Up Revised Counselling Schedule 2025','Bihar ITI CAT Offline Mop-Up Counselling 2025','UP Polytechnic JEECUP Online Counseling 2025','MUIT Diploma Admissions Online Form 2025','MUIT Noida MAJMC, BAJMC, Bachelor of Animation Online Form 2025'],
+    'Documents': ['NIELIT CCC Online Form, Admit Card, Result 2026','UP Scholarship Online Form 2026-27','Rajasthan Uttar Matric Scholarship 2026','Aadhar Card Download, Correction, Status 2026','PAN Card Registration, Correction & Other Service 2026','UP Income, Cast, Residential Certificate Online Verification 2026','Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026','Voter ID Registration & Other Voter Service 2026','Bihar Dakhil Kharij, Registration Online 2026','UP Dakhil Kharij, Registration Online 2026','Delhi Laxmi Yojana Form 2026','UP Police OTR Registration 2025'],
+    '10th/ITI Jobs': ['UPSSSC Junior Engineer JE (Electrical) Online Form 2026','MPESB MP Police Constable Driver Online Form 2026','MPESB Group 3 Sub Engineer & Other Post Online Form 2026','ITBP HC (Motor Mechanic) Online Form 2026','UKSSSC Group C Various Post Online Form 2026','JSSC 10+2 Inter Level JILCCE Online form 2026','RRC SR Apprentice Online Form 2026 (4471 Posts)','RRC ECOR Apprentice Online Form 2026','PGCIL Apprentice Online Form 2026','RCF Kapurthala Apprentice Online Form 2026','Odisha Anganwadi Bharti Online Form 2026'],
+    'Outsourcing Jobs': ['UPSRTC Ghaziabad Bus Conductor Online Form 2027','UPSRTC Meerut Bus Conductor Online Form 2027','UP Ballia ECCE Educator Online Form 2026','UP Balrampur ECCE Educator Online Form 2026','UP Saharanpur ECCE Educator Online Form 2026','UP Mahoba ECCE Educator Online Form 2026','UP Varanasi ECCE Educator Online Form 2026','UP Unnao ECCE Educator Online Form 2026','UP Sant Ravidas Nagar ECCE Educator Online Form 2026','UP Ayodhya ECCE Educator Online Form 2026','UP Prayagraj ECCE Educator Online Form 2026','UP Sant Kabir Nagar ECCE Educator Online Form 2026','UP Bulandshahar ECCE Educator Online Form 2026','UP Kanpur ECCE Educator Online Form 2026'],
+    'Syllabus': ['CTET Exam Admit Card 2026','ASRB ICAR Technical Assistant Online Form 2026','UPPSC Various Posts Online Form 2026','AAI Junior Executive & Manager Admit Card 2026','Bank Of Baroda LBO Admit Card 2026 – Out']
+    };
+
+    const categoryTitles = {
+        'Resalts': 'All Results', 'Latest Jobs': 'All Latest Jobs', 'Admit Cards': 'All Admit Cards',
+        'Answer Key': 'All Answer Keys', 'Admission': 'All Admissions', 'Documents': 'All Documents & Services',
+        '10th/ITI Jobs': 'All 10th/ITI Jobs', 'Outsourcing Jobs': 'All Private & Outsourcing Jobs', 'Syllabus': 'All Syllabus'
+    };
+
+    // ============================================================
+    //  HELPER: Get Official Domain
+    // ============================================================
+    function getOfficialDomain(title) {
+        const map = {
+            'bpsc': 'bpsc.bih.nic.in', 'sbi': 'sbi.co.in', 'ibps': 'ibps.in',
+            'upsssc': 'upsssc.gov.in', 'ssc': 'ssc.nic.in', 'upsc': 'upsc.gov.in',
+            'rrb': 'rrbapply.gov.in', 'nta': 'nta.ac.in', 'ugc net': 'ugcnet.nta.nic.in',
+            'ctet': 'ctet.nic.in', 'neet': 'neet.nta.nic.in', 'cuet': 'cuet.nta.nic.in',
+            'jee': 'jeemain.nta.nic.in', 'gate': 'gate.iitb.ac.in',
+            'india post': 'indiapostgdsonline.gov.in', 'rrc': 'rrcb.gov.in',
+            'bihar police': 'csbc.bih.nic.in', 'up police': 'uppbpb.gov.in',
+            'mp police': 'peb.mp.gov.in', 'rajasthan police': 'police.rajasthan.gov.in',
+            'lic': 'licindia.in', 'esic': 'esic.nic.in', 'aiims': 'aiims.edu',
+            'isro': 'isro.gov.in', 'drdo': 'drdo.gov.in', 'cisf': 'cisfrectt.cisf.gov.in',
+            'bsf': 'bsf.gov.in', 'ongc': 'ongc.in', 'jeecup': 'jeecup.org',
+            'upcisb': 'upcisb.upsdc.gov.in', 'rrvunl': 'energy.rajasthan.gov.in/rrvun/'
+        };
+        const lower = title.toLowerCase();
+        for (const [key, domain] of Object.entries(map)) {
+            if (lower.includes(key)) return 'https://' + domain;
+        }
+        return null;
+    }
+
+    // ============================================================
+    //  SHOW DETAIL (WITH FIXED COUNTDOWN)
+    // ============================================================
+    let currentDetailTitle = '';
+    let countdownIntervalId = null;
+
+    function showDetail(title) {
+        if (!title) return;
+
+        if (['Resalts', 'Latest Jobs', 'Answer Key', 'Admit Cards', 'Admission', 'Documents', '10th/ITI Jobs',
+             'Outsourcing Jobs', 'Syllabus', 'Menu', 'Resalt', 'Admit Card', 'Jobs', 'Programs', 'Schools'
+            ].includes(title)) {
+            showViewMore(title);
+            return;
+        }
+
+        document.getElementById('homePage').style.display = 'none';
+        document.getElementById('detailPage').style.display = 'block';
+        document.getElementById('viewMorePage').style.display = 'none';
+        currentDetailTitle = title;
+
+        // Clear previous countdown interval
+        if (countdownIntervalId) {
+            clearInterval(countdownIntervalId);
+            countdownIntervalId = null;
+        }
+
+        let data = examData[title];
+        
+        if (!data) {
+            let found = null;
+            for (const key of Object.keys(examData)) {
+                if (title.toLowerCase().includes(key.toLowerCase()) || key.toLowerCase().includes(title.toLowerCase())) {
+                    found = examData[key];
+                    break;
+                }
+            }
+            if (found) data = found;
+        }
+
+        if (!data) {
+            const safeOfficial = getOfficialDomain(title) || '#';
+            data = {
+                title: title || 'Sarkari Result',
+                intro: 'Detailed information for this entry is being updated. Please verify all dates and details on the official website.',
+                publication_date: 'Updating Soon', start_date: 'Updating Soon',
+                last_date: 'Updating Soon', exam_date: 'Updating Soon',
+                admit_release_date: 'Updating Soon', result_date: 'Updating Soon',
+                tier_details: 'Check official notification', interview_date: 'Not Applicable',
+                fee: ['Check official website'], age: ['Check official website'],
+                total: 'Updating Soon', vacancy: [],
+                eligibility: 'Check official notification',
+                selection: ['Check official notification'],
+                official: safeOfficial, apply: safeOfficial, register: safeOfficial,
+                login: safeOfficial, syllabus: safeOfficial, pattern: safeOfficial,
+                cutoff: safeOfficial, notification: safeOfficial, admit: safeOfficial, result: safeOfficial,
+                faq: [['Status?', 'Data being updated. Visit official site.']]
+            };
+        }
+
+        if (!data.official || data.official === '#') {
+            const domain = getOfficialDomain(title);
+            if (domain) data.official = domain;
+        }
+
+        document.getElementById('dtTitle').innerText = data.title || title;
+
+        const officialUrl = data.official || '#';
+        document.getElementById('officialSiteLink').href = officialUrl;
+        document.getElementById('officialSiteLink').textContent = officialUrl !== '#' ? officialUrl : 'Visit Official Website';
+        document.getElementById('dtMeta').style.display = officialUrl !== '#' ? 'block' : 'none';
+
+        document.getElementById('dtIntro').innerHTML = data.intro || 'Details based on official notifications and historical trends.';
+
+        // ✅ FIXED COUNTDOWN TIMER
+        let countdownContainer = document.getElementById('dtCountdown');
+        countdownContainer.innerHTML = '';
+        
+        if (data.last_date && data.last_date !== 'Updating Soon' && data.last_date !== 'Not Applicable') {
+            let lastDate = new Date(data.last_date.replace(/(\d+)\s+(\w+)\s+(\d+)/, '$1 $2 $3'));
+            if (!isNaN(lastDate)) {
+                function updateCountdown() {
+                    let now = new Date();
+                    let diff = lastDate - now;
+                    let isExpired = diff < 0;
+                    let days = Math.floor(Math.abs(diff) / (1000*60*60*24));
+                    let hours = Math.floor((Math.abs(diff) % (1000*60*60*24)) / (1000*60*60));
+                    let minutes = Math.floor((Math.abs(diff) % (1000*60*60)) / (1000*60));
+                    countdownContainer.innerHTML = `
+                        <div class="countdown-box ${isExpired ? 'expired' : ''}">
+                            <div class="label">${isExpired ? '⏰ Application Closed' : '⏰ Time Remaining to Apply'}</div>
+                            <div class="timer">
+                                <div class="time-unit"><span class="num">${days}</span><span class="unit">Days</span></div>
+                                <div class="time-unit"><span class="num">${hours}</span><span class="unit">Hours</span></div>
+                                <div class="time-unit"><span class="num">${minutes}</span><span class="unit">Mins</span></div>
+                            </div>
+                            <div style="margin-top:8px; font-size:13px;">Last Date: <b>${data.last_date}</b></div>
+                        </div>
+                    `;
+                }
+                updateCountdown();
+                countdownIntervalId = setInterval(updateCountdown, 60000);
+            }
+        }
+
+        let content = '';
+        content += `<div class="dt-card"><div class="dt-card-header">📅 Important Dates</div><div class="dt-card-body"><ul>`;
+        if (data.publication_date) content += `<li><b>Publication Date:</b> ${data.publication_date}</li>`;
+        if (data.start_date) content += `<li><b>Application Start:</b> ${data.start_date}</li>`;
+        if (data.last_date) content += `<li><b>Application Last Date:</b> ${data.last_date}</li>`;
+        if (data.exam_date) content += `<li><b>Exam Date:</b> ${data.exam_date}</li>`;
+        if (data.admit_release_date) content += `<li><b>Admit Card Release:</b> ${data.admit_release_date}</li>`;
+        if (data.result_date) content += `<li><b>Result Date:</b> ${data.result_date}</li>`;
+        if (data.tier_details) content += `<li><b>Exam Tiers:</b> ${data.tier_details}</li>`;
+        if (data.interview_date) content += `<li><b>Interview Date:</b> ${data.interview_date}</li>`;
+        content += `</ul></div></div>`;
+
+        content += `<div class="dt-card"><div class="dt-card-header orange">💰 Application Fee</div><div class="dt-card-body"><ul>`;
+        (data.fee || ['Refer to official website']).forEach(d => content += `<li>${d}</li>`);
+        content += `</ul></div></div>`;
+
+        content += `<div class="dt-card"><div class="dt-card-header green">🎂 Age Limits</div><div class="dt-card-body"><ul>`;
+        (data.age || ['Refer to official website']).forEach(d => content += `<li>${d}</li>`);
+        content += `</ul></div></div>`;
+
+        content += `<div class="dt-card"><div class="dt-card-header teal">📊 Total Post</div><div class="dt-card-body"><div class="total-number">${data.total || 'Refer to official website'}</div></div></div>`;
+
+        if (data.vacancy && data.vacancy.length > 0 && data.vacancy[0][0] !== 'Refer official website') {
+            content += `<div class="dt-card"><div class="dt-card-header blue">📋 Post-wise Vacancy Details</div><div class="dt-card-body"><table class="dt-table"><tr><th>Post / Category</th><th>Regular</th><th>Backlog</th></tr>`;
+            data.vacancy.forEach(row => content += `<tr><td>${row[0]}</td><td>${row[1]}</td><td>${row[2] || '—'}</td></tr>`);
+            content += `</table></div></div>`;
+        }
+
+        content += `<div class="dt-card"><div class="dt-card-header blue">🎯 Eligibility</div><div class="dt-card-body">${data.eligibility || 'Refer to official notification.'}</div></div>`;
+
+        content += `<div class="dt-card"><div class="dt-card-header pink">📌 Mode Of Selection</div><div class="dt-card-body"><ul>`;
+        (data.selection || ['Refer to official notification']).forEach(d => content += `<li>${d}</li>`);
+        content += `</ul></div></div>`;
+
+        if (data.faq && data.faq.length > 0) {
+            content += `<div class="dt-card"><div class="dt-card-header blue">❓ Important Questions</div><div class="dt-faq">`;
+            data.faq.forEach(q => content += `<div class="dt-faq-item"><div class="q">Q: ${q[0]}</div><div class="a">A: ${q[1]}</div></div>`);
+            content += `</div></div>`;
+        }
+
+        document.getElementById('dtContent').innerHTML = content;
+
+        const baseUrl = data.official && data.official !== '#' ? data.official : '#';
+
+        function setLink(id, url) {
+            const el = document.getElementById(id);
+            if (el) {
+                const finalUrl = (url && url !== '#') ? url : baseUrl;
+                el.href = finalUrl;
+                if (finalUrl === '#') {
+                    el.style.opacity = '0.5';
+                    el.style.pointerEvents = 'none';
+                } else {
+                    el.style.opacity = '1';
+                    el.style.pointerEvents = 'auto';
+                }
+            }
+        }
+
+        setLink('linkApply', data.apply);
+        setLink('linkRegister', data.register);
+        setLink('linkLogin', data.login);
+        setLink('linkOfficial', data.official);
+        setLink('linkSyllabus', data.syllabus || data.official);
+        setLink('linkPattern', data.pattern);
+        setLink('linkCutoff', data.cutoff);
+        setLink('linkNotification', data.notification);
+        setLink('linkAdmit', data.admit);
+        setLink('linkResult', data.result);
+
+        if (data.official && data.official !== '#') {
+            document.getElementById('officialSiteLink').href = data.official;
+            document.getElementById('officialSiteLink').textContent = data.official;
+        }
+
+        window.scrollTo(0, 0);
+    }
+
+    // ============================================================
+    //  VOICE SEARCH
+    // ============================================================
+    function startVoiceSearch() {
+        if (!('webkitSpeechRecognition' in window) && !('SpeechRecognition' in window)) {
+            alert('Voice search is not supported in your browser. Please use Chrome.');
+            return;
+        }
+        
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        const recognition = new SpeechRecognition();
+        recognition.lang = 'en-IN';
+        recognition.interimResults = false;
+        recognition.maxAlternatives = 1;
+        
+        const voiceBtn = document.getElementById('voiceBtn');
+        voiceBtn.classList.add('listening');
+        voiceBtn.textContent = '🔴';
+        
+        recognition.start();
+        
+        recognition.onresult = function(event) {
+            const transcript = event.results[0][0].transcript;
+            document.getElementById('jobSearch').value = transcript;
+            filterJobs();
+            voiceBtn.classList.remove('listening');
+            voiceBtn.textContent = '🎤';
+        };
+        
+        recognition.onerror = function(event) {
+            console.error('Voice error:', event.error);
+            voiceBtn.classList.remove('listening');
+            voiceBtn.textContent = '🎤';
+            if (event.error === 'no-speech') {
+                alert('No speech detected. Please try again.');
+            } else if (event.error === 'not-allowed') {
+                alert('Microphone access denied. Please allow microphone access.');
+            }
+        };
+        
+        recognition.onend = function() {
+            voiceBtn.classList.remove('listening');
+            voiceBtn.textContent = '🎤';
+        };
+    }
+
+    // ============================================================
+    //  CLEAR SEARCH
+    // ============================================================
+    function clearSearch() {
+        document.getElementById('jobSearch').value = '';
+        document.getElementById('clearBtn').style.display = 'none';
+        filterJobs();
+        document.getElementById('jobSearch').focus();
+    }
+
+    // Show/hide clear button based on input
+    document.addEventListener('DOMContentLoaded', function() {
+        const searchInput = document.getElementById('jobSearch');
+        const clearBtn = document.getElementById('clearBtn');
+        
+        searchInput.addEventListener('input', function() {
+            clearBtn.style.display = this.value.length > 0 ? 'flex' : 'none';
+        });
+    });
+
+    // ============================================================
+    //  SEARCH FUNCTIONALITY (Exact Word-Boundary)
+    // ============================================================
+    function filterJobs() {
+        let input = document.getElementById('jobSearch').value.toLowerCase().trim();
+        let lists = document.querySelectorAll('.box-content ul');
+        
+        if (input === '') {
+            lists.forEach(ul => {
+                ul.querySelectorAll('li').forEach(li => li.style.display = "");
+                let box = ul.closest('.box');
+                if (box) box.style.display = "flex";
+            });
+            return;
+        }
+        
+        let words = input.split(/\s+/);
+        
+        lists.forEach(ul => {
+            let items = ul.querySelectorAll('li');
+            let hasVisible = false;
+            
+            items.forEach(li => {
+                let text = li.textContent.toLowerCase();
+                let match = words.every(word => {
+                    let textWords = text.split(/[\s,\/\-\(\)]+/);
+                    return textWords.some(tw => tw.startsWith(word));
+                });
+                if (match) {
+                    li.style.display = "";
+                    hasVisible = true;
+                } else {
+                    li.style.display = "none";
+                }
+            });
+            
+            let box = ul.closest('.box');
+            if (box) box.style.display = hasVisible ? "flex" : "none";
+        });
+    }
+
+    // ============================================================
+    //  SORT FUNCTIONALITY
+    // ============================================================
+    function sortJobs() {
+        let sortBy = document.getElementById('jobSort').value;
+        let boxes = document.querySelectorAll('.box');
+        
+        boxes.forEach(box => {
+            let ul = box.querySelector('ul');
+            if (!ul) return;
+            let items = Array.from(ul.querySelectorAll('li'));
+            
+            if (sortBy === 'az') {
+                items.sort((a, b) => a.textContent.localeCompare(b.textContent));
+            } else if (sortBy === 'za') {
+                items.sort((a, b) => b.textContent.localeCompare(a.textContent));
+            } else if (sortBy === 'newest' || sortBy === 'oldest') {
+                items.sort((a, b) => {
+                    let dateA = extractDate(a.textContent);
+                    let dateB = extractDate(b.textContent);
+                    return sortBy === 'newest' ? dateB - dateA : dateA - dateB;
+                });
+            }
+            
+            items.forEach(item => ul.appendChild(item));
+        });
+    }
+    
+    function extractDate(text) {
+        let months = {jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+        let m = text.match(/(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\s+(\d{4})/i);
+        if (m) return new Date(m[3], months[m[2].toLowerCase().substr(0,3)], m[1]);
+        m = text.match(/(\d{4})/);
+        return m ? new Date(m[1]) : new Date(0);
+    }
+
+    // ============================================================
+    //  VIEW MORE
+    // ============================================================
+    function showViewMore(category) {
+        if (!category) return;
+        document.getElementById('homePage').style.display = 'none';
+        document.getElementById('detailPage').style.display = 'none';
+        document.getElementById('viewMorePage').style.display = 'block';
+
+        const title = categoryTitles[category] || category;
+        document.getElementById('vmTitle').innerText = title;
+        document.getElementById('vmIntro').innerHTML = 'Showing ' + (viewMoreCategories[category]?.length || 0) + ' additional entries.';
+
+        const entries = viewMoreCategories[category] || [];
+        const container = document.getElementById('vmContent');
+        container.innerHTML = '';
+
+        if (entries.length === 0) {
+            container.innerHTML = '<p style="grid-column:1/-1; text-align:center; padding:40px;">No additional entries found.</p>';
+            return;
+        }
+
+        entries.forEach(titleKey => {
+            const entryDiv = document.createElement('div');
+            entryDiv.style.cssText = 'padding:12px; border:1px solid #ddd; border-radius:5px; cursor:pointer; transition:background 0.2s; background:#fff;';
+            entryDiv.onmouseover = () => entryDiv.style.background = '#f0f4ff';
+            entryDiv.onmouseout = () => entryDiv.style.background = '#fff';
+            entryDiv.onclick = () => {
+                document.getElementById('viewMorePage').style.display = 'none';
+                showDetail(titleKey);
+            };
+
+            const data = examData[titleKey];
+            const displayName = data?.title || titleKey;
+            const dateInfo = data?.publication_date || data?.exam_date || 'Details available';
+
+            entryDiv.innerHTML = `
+                <div style="font-weight:600; font-size:14px; color:#0000EF;">${displayName}</div>
+                <div style="font-size:12px; color:#666; margin-top:4px;">${dateInfo}</div>
+            `;
+            container.appendChild(entryDiv);
+        });
+
+        window.scrollTo(0, 0);
+    }
+
+    function showHome() {
+        document.getElementById('homePage').style.display = 'block';
+        document.getElementById('detailPage').style.display = 'none';
+        document.getElementById('viewMorePage').style.display = 'none';
+        if (countdownIntervalId) { clearInterval(countdownIntervalId); countdownIntervalId = null; }
+        window.scrollTo(0, 0);
+    }
+
+    function closeViewMore() { showHome(); }
+
+    window.addEventListener('DOMContentLoaded', function() {
+        const hash = decodeURIComponent(window.location.hash.replace('#', ''));
+        if (hash) setTimeout(() => showDetail(hash), 100);
+    });
+
+    console.log('✅ Website fully loaded. All features ready.');
+</script>
+</body>
+</html>
